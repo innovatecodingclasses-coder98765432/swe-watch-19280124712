@@ -142,7 +142,6 @@ Hyundai Motor Company | UX Prototype Intern | Irvine, CA | https://careers-ameri
 ICONIQ Capital | Engineering Intern | SF | https://job-boards.greenhouse.io/iconiqhandshake/jobs/8394060
 ISO New England | Market Analysis Tool Intern - Market Analysis Tool 🎓 | Holyoke, MA | https://job-boards.greenhouse.io/studentinternships/jobs/4456528009
 Illinois Tool Works | Software Engineer Intern - Application Software | Eden Prairie, MN | https://careers.itw.com/global/en/job/JR10491
-Illinois Tool Works | Software Engineer Intern - Application Software | Eden Prairie, MN | https://itw.wd5.myworkdayjobs.com/external/job/MTS-Headquarters/Summer-2027-Software-Engineer-Intern--Application-Software-_JR10491-1
 Illinois Tool Works | Software Engineer Intern | Fairmont, MN | https://itw.wd5.myworkdayjobs.com/external/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356
 Illinois Tool Works | Software or Computer Engineer Intern | Fairmont, MN | https://careers.itw.com/global/en/job/JR11356
 Illumio | Engineering Intern - Architecture Platform | Sunnyvale, CA | https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293/application
@@ -223,7 +222,6 @@ Nintendo | Software Engineer Intern - Platform Security | Redmond, WA | https://
 Nissan Global | AI Agent Architect Intern | Farmington Hills, MI | https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Farmington-Hills-Michigan---United-States-of-America/AI-Agent-Architect---Summer-2027---Farmington-Hills--MI_R00214218
 Nissan Global | EA & Cloud Intern | Franklin, TN | https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/EA---Cloud-Intern---Summer-2027---Franklin--TN_R00214214
 Nissan Global | Financial AI Engineer Intern | Franklin, TN | https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Financial-AI-Engineering-Intern---Summer-2027---Franklin--TN_R00214241
-Nissan Global | Systems Engineer Intern - Summer 2027 | Canton, MS | https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Canton-Mississippi---United-States-of-America/Systems-Engineer-Intern---Summer-2027---Canton--MS_R00214882
 Northrop Grumman | Computer Systems Analyst Intern | Linthicum Heights, MD | https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Analyst-Intern---Baltimore-MD_R10262887
 Notion | Software Engineer Intern - Frontend | NYC | https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413/application
 Notion | Software Engineer Intern - iOS | NYC | https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947/application
@@ -297,8 +295,6 @@ Shield AI | Software Engineer Intern Co-op | Dallas, TX | https://jobs.ashbyhq.c
 Shield AI | Software Engineer Intern | San Diego, CA | https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a/application
 Shield AI | Software Engineering Intern | Dallas, TX | https://jobs.ashbyhq.com/shield/f96617c2-a120-4b3b-844d-790fcda42503/application
 Sierra Space | Software Engineering Intern - Software Engineering | 5 locations Madison, WI Centennial, CO Durham, NC Louisville, CO Broomfield, CO | https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Software-Engineering_R26560-1
-Sigma Computing | Software Engineer Intern - Summer 2027 | SF NYC | https://job-boards.greenhouse.io/sigmacomputing/jobs/7850795003
-Sigma Computing | Software Engineer Intern | NYC | https://job-boards.greenhouse.io/sigmacomputing/jobs/8001295003
 Signet Jewelers | AWS Developer Intern | Dallas, TX | https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1
 Signet Jewelers | Developer Intern | Dallas, TX | https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731
 Simons Foundation | Software Engineer Intern | NYC | https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210
