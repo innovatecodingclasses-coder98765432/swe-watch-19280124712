@@ -173,7 +173,6 @@ Lucid Motors | ADAS Platform Tools Intern 🎓 | Newark, CA | https://lucidmotor
 Lucid Motors | IT AI Engineering Intern | Newark, CA | https://lucidmotors.com/careers/search/5290776007
 Lucid Motors | Infotainment Software Intern | Newark, CA | https://lucidmotors.com/careers/search/5290921007
 M&T Bank | Technology Intern | Buffalo, NY | https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627
-Macy's | Software Engineer Intern | Johns Creek, GA | https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/91780
 ManTech | C++ Developer Intern | Lexington Park, MD | https://mantech.avature.net/en_US/careers/JobDetail/67268
 Marmon Holdings | AI Development Intern - Data Services | Chicago, IL | https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1
 Marvell | AI Infrastructure Engineer Intern | Santa Clara, CA | https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829
@@ -239,7 +238,6 @@ Pason Systems | Software Developer Intern - Datahub | Calgary, AB, Canada | http
 Pinterest | Software Engineer Intern | Remote in USA | https://www.pinterestcareers.com/jobs/
 Podium Automation | Software Engineer Intern - Summer 2027 | NYC | https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8/application
 Podium | Software Engineer Intern | Lehi, UT | https://job-boards.greenhouse.io/podium81/jobs/8396524
-Point72 | Software Engineer Intern | NYC | https://boards.greenhouse.io/point72/jobs/8885733002
 Proofpoint | AI Integration Intern | Toronto, ON, Canada | https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Toronto-Canada/AI-Integration-Intern_R15131
 Proofpoint | Software Engineer Intern | Toronto, ON, Canada Pittsburgh, PA Draper, UT | https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093
 Qualcomm | Applied AI Engineering Intern - Hardware Systems | Vancouver, BC, Canada | https://qualcomm.eightfold.ai/careers/job/446721678733
@@ -294,7 +292,6 @@ Simons Foundation | Software Engineer Intern | NYC | https://simonsfoundation.wd
 Skydio | Frontend Software Engineer Intern | San Mateo, CA | https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd/application
 Skydio | Middleware Software Engineer Intern | San Mateo, CA | https://jobs.ashbyhq.com/skydio/c85af510-9fe4-4167-a914-c3ab344bef03/application
 Skydio | Mobile Software Engineer Intern | San Mateo, CA | https://jobs.ashbyhq.com/skydio/8a237302-3fe8-4403-b32b-7690f333ba52/application
-Skydio | Software Engineer Intern | San Mateo, CA | https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c/application
 Smartsheet | Software Engineer Intern - AI Experience Team | Bellevue, WA | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285
 Smartsheet | Software Engineer Intern - Agent Engineering | Bellevue, WA | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895
 Smartsheet | Software Engineer Intern - Resource Management Team | Bellevue, WA | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930
@@ -390,4 +387,3 @@ Zoox | Software Engineer Intern - Software Systems | Foster City, CA | https://j
 iCapital Network | Post-Investments Technology Intern | NYC | https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002
 iCapital Network | Pre-Investments Technology Intern | NYC | https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002
 iCapital Network | SI and Annuities Intern | NYC | https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958714002
-onsemi | Manufacturing AI Engineering Intern | Hopewell Junction, NY | https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506642
