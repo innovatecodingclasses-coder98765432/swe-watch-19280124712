@@ -261,6 +261,7 @@ PTC | Creo Core Geometry Intern | Boston, MA | https://ptc.wd1.myworkdayjobs.com
 PTC | Creo Graphics Engineering Intern | Boston, MA | https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Graphics-Engineering-Intern--Summer-2027-_JR112970
 PTC | Full-Stack Engineer Intern - Cloud Data Management - CAD | Boston, MA | https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Software-Engineering-Intern--Summer-2027-_JR113015
 PTC | Software Engineer Intern | Boston, MA | https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Software-Engineer-Intern--Summer-2027-_JR112943
+Paccar | Software Development Intern | McKinney, TX | https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/
 Parallel Wireless | PHY Software Engineer Intern | Bristol, UK | https://jobs.lever.co/parallelwireless/d30be600-d1cd-4579-9875-ac70c72a4426/apply
 Parspec | Application Engineer Intern | San Mateo, CA | https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244/application
 Pason Systems | Software Developer Intern - Datahub | Calgary, AB, Canada | https://recruiting.ultipro.ca/PAS5000PASON/JobBoard/736c1025-c469-4ece-a487-4884545272a7/OpportunityDetail
@@ -353,7 +354,6 @@ Smartsheet | Software Engineer Intern - Create, Onboarding & Learning Team | Bel
 Smartsheet | Software Engineer Intern - Resource Management Team | Bellevue, WA | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930
 Smartsheet | Software Engineering Intern - Knowledge Graph Team | Bellevue, WA | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329
 Smartsheet | Software Engineering Intern - Subscriptions Team | Bellevue, WA | https://job-boards.greenhouse.io/smartsheetur/jobs/8457811
-Smartsheet | Software Engineering Intern - Table Team | Bellevue, WA | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526
 Smartsheet | Software Engineering Intern - Vsactual | Bellevue, WA | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760
 Snap | Software Engineer Intern - Summer 2027 | 4 locations LA NYC Bellevue, WA Sunnyvale, CA | https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI
 Sonatype | Software Engineer Intern | Atlanta, GA | https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply
