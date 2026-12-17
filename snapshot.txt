@@ -72,6 +72,7 @@ CVS Health | Software Engineer Intern - Platform & Applications | 4 locations Da
 Cadence Design Systems | Software Engineer Intern | Edinburgh, UK | https://cadence.wd1.myworkdayjobs.com/External_Careers/job/EDINBURGH-01/Intern-Software-Engineer--Summer-2027--Three-Month-Duration----_R57170
 Cadence Design Systems | Software Engineer Intern | Edinburgh, UK | https://cadence.wd1.myworkdayjobs.com/External_Careers/job/EDINBURGH-01/Intern-Software-Engineer--Summer-2027--Three-Month-Duration-_R57171-1
 Cadence Design Systems | Software Engineer Intern | Edinburgh, UK | https://cadence.wd1.myworkdayjobs.com/External_Careers/job/EDINBURGH-01/Intern-Software-Engineer--Summer-2027--Three-Month-Duration-_R57246
+Camping World | Junior AI Engineer Intern | Chicago, IL | https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290
 Cantor Fitzgerald | Technology Summer Internship - Development | London, UK | https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250537
 Capital One | Backend Software Engineer Intern - Customer Acquisitions App Experience | Toronto, ON, Canada | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201
 Capital One | Backend Software Engineer Intern - Team BackToTheCRedit | Toronto, ON, Canada | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271
@@ -129,6 +130,7 @@ Forward Networks | Productivity Engineering Intern | Santa Clara, CA | https://j
 Forward Networks | Software Engineer Intern - Java - Apps Team | Santa Clara, CA | https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003
 Frazer-Nash Consultancy | Data Science & Software Engineer Intern | Leatherhead, UK | https://apply.workable.com/frazer-nash-15/j/BD645E702D/apply
 Freddie Mac | Software Engineering and Data Intern | McLean, VA | https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892
+G-Research | Architecture and Innovation Software Engineer Intern | London, UK | https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891
 GM Financial | Robotic Process Automation Intern | Irving, TX | https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394
 Genentech | Computational Sciences Center of Excellence Intern - Analytics and Workflows 🎓 | South SF | https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Sciences-Center-of-Excellence--CsCOE----Analytics-and-Workflows--A-W-_202612-132040
 Genentech | Computational Sciences Intern - Center of Excellence 🎓 | South SF | https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742
@@ -174,7 +176,6 @@ Illinois Tool Works | Software Engineer Intern | Fairmont, MN | https://itw.wd5.
 Illinois Tool Works | Software or Computer Engineer Intern | Fairmont, MN | https://careers.itw.com/global/en/job/JR11356
 Illumio | Engineering Intern - Architecture Platform | Sunnyvale, CA | https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293/application
 Illumio | Security Platforms Engineer Intern - Security Platforms | Sunnyvale, CA | https://jobs.ashbyhq.com/illumio/95bc7491-9b2f-493c-9297-e9cb36a63b45/application
-Infleqtion | Software Engineer Intern | Boulder, CO | https://apply.workable.com/coldquanta/j/C9C9A6A200/apply
 Infleqtion | Software Engineer Intern | Madison, WI | https://apply.workable.com/coldquanta/j/762CA7A812/apply
 Integrate | Software Engineer Intern | Seattle, WA | https://jobs.ashbyhq.com/integrate/7681f59b-70c0-414b-96d9-ae8925cc2ed3/application
 Integration Innovation (i3) | Software Engineering Intern | Huntsville, AL | https://i3-corps.jibeapply.com/jobs/5819
@@ -184,6 +185,7 @@ Intercontinental Exchange | Integration Intern | Jacksonville, FL | https://ice.
 Intercontinental Exchange | Software Engineer Intern - Java | Jacksonville, FL | https://careers-ice.icims.com/jobs/14078/job
 Intercontinental Exchange | Software Engineer Intern - Java | Jacksonville, FL | https://ice.jibeapply.com/jobs/14078
 Intuitive Surgical | Manufacturing Software Engineer Intern | Sunnyvale, CA | https://jobs.smartrecruiters.com/Intuitive/744000167342199
+Intuitive Surgical | Software Engineer Intern | Sunnyvale, CA | https://jobs.smartrecruiters.com/Intuitive/744000167742699
 Jabil | Software Engineer Intern - Power Electronics | St. Petersburg, FL | https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637
 Javelin Global Commodities | Software Engineering Intern | London, UK | https://apply.workable.com/javelin-global-commodities/j/CAF64E75BF/apply
 Javelin Global Commodities | Software Engineering Intern | London, UK | https://apply.workable.com/javelin-global-commodities/j/E8A0DF125D/apply
@@ -214,6 +216,7 @@ Michaels Stores | Software Engineer Intern | Irving, TX | https://michaels.wd5.m
 Microsoft | Software Engineer Intern - CoreAI | SF Redmond, WA NYC | https://apply.careers.microsoft.com/careers/job/1970393557114913
 Microsoft | UX Engineer Intern | Redmond, WA | https://apply.careers.microsoft.com/careers/job/1970393557078228
 Moloco | Software Engineer Intern | Seattle, WA Menlo Park, CA | https://job-boards.greenhouse.io/moloco/jobs/8220100003
+Motorola Solutions | Android Platform Software Engineer Intern | Schaumburg, IL Plantation, FL | https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365
 Motorola Solutions | Software Developer Intern | Utah | https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446
 Muon Space | Software Engineer Intern - Information Systems | San Jose, CA | https://job-boards.greenhouse.io/muonspace/jobs/5293973007
 NVIDIA | AI and Quant Devtech Engineering Intern 🎓 | Canada Santa Clara, CA United States | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517
@@ -230,6 +233,7 @@ NetJets | Software Engineer Intern | Columbus, OH | https://netjets.jobs.hr.clou
 Netic | Software Engineer Intern | SF | https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1/application
 Nex | Software Engineer Intern - Sports & Fitness - Game Development | San Jose, CA | https://job-boards.greenhouse.io/nex/jobs/5421056008
 Nightwing Intelligence Solutions | Software Developer Intern/Co-op | Huntsville, AL | https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348
+NinjaHoldings | Software Engineer Intern | Chicago, IL | https://ninjaholdings.breezy.hr/p/23a015fea536/apply
 Nintendo | Software Engineer Intern - Audio | Redmond, WA | https://careers.nintendo.com/
 Nintendo | Software Engineer Intern - CPU Debugger - NTD | Redmond, WA | https://careers.nintendo.com/
 Nintendo | Software Engineer Intern - CPU Profiler | Redmond, WA | https://careers.nintendo.com/
@@ -261,6 +265,7 @@ Parallel Wireless | PHY Software Engineer Intern | Bristol, UK | https://jobs.le
 Parspec | Application Engineer Intern | San Mateo, CA | https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244/application
 Pason Systems | Software Developer Intern - Datahub | Calgary, AB, Canada | https://recruiting.ultipro.ca/PAS5000PASON/JobBoard/736c1025-c469-4ece-a487-4884545272a7/OpportunityDetail
 Pinterest | Software Engineer Intern | Remote in USA | https://www.pinterestcareers.com/jobs/
+Planet Labs | Radiometry Software Engineering Intern - Calibration & Validation | SF | https://job-boards.greenhouse.io/planetlabs/jobs/8496900
 Planet Labs | Software Engineer Intern - Enterprise AI | SF | https://job-boards.greenhouse.io/planetlabs/jobs/8448489
 Podium | Software Engineer Intern | Lehi, UT | https://job-boards.greenhouse.io/podium81/jobs/8396524
 PricewaterhouseCoopers (PwC) | Tax Technology Enabled Delivery Co-op - Non-Cpa | Toronto, ON, Canada | https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD
@@ -272,6 +277,7 @@ Qualcomm | Embedded Software Engineering Intern - Interim Engineering Intern - S
 Qualcomm | GPU Compiler Development Intern - Interim Engineering Intern - HW | Markham, ON, Canada | https://qualcomm.eightfold.ai/careers/job/446722198182
 Quest Analytics | Software Engineer Intern - C# - ASP.NET | Overland Park, KS | https://jobs.lever.co/questanalytics/8e5758b7-6945-4c22-9f89-3d029ca9716f/apply
 REGENT | Mission Software Engineering Intern 🎓 | North Kingstown, RI | https://jobs.ashbyhq.com/regent/1da518a0-9030-48d1-a58c-15d1f88f0eaa/application
+RTX | Networking and Machine Learning Research Intern | Cambridge, MA | https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566
 RaceTrac | Retail Technologies Intern | Atlanta, GA | https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046
 RaceTrac | Software Developer Intern | Atlanta, GA | https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044
 Ralliant | AI Product Quality & Innovation Intern | Beaverton, OR | https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333
@@ -340,6 +346,7 @@ Skydio | Frontend Software Engineer Intern | San Mateo, CA | https://jobs.ashbyh
 Skydio | Middleware Software Engineer Intern | San Mateo, CA | https://jobs.ashbyhq.com/skydio/c85af510-9fe4-4167-a914-c3ab344bef03/application
 Skydio | Mobile Software Engineer Intern | San Mateo, CA | https://jobs.ashbyhq.com/skydio/8a237302-3fe8-4403-b32b-7690f333ba52/application
 Skydio | Wireless Software Engineer Intern | San Mateo, CA | https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639/application
+Skyworks | AI Engineering Co-op 🎓 | United States | https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/
 Smartsheet | Software Engineer Intern - AI Experience Team | Bellevue, WA | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285
 Smartsheet | Software Engineer Intern - Agent Engineering | Bellevue, WA | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895
 Smartsheet | Software Engineer Intern - Create, Onboarding & Learning Team | Bellevue, WA | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149
@@ -374,6 +381,7 @@ Synopsys | AI Engineering Intern | Mississauga, ON, Canada | https://synopsys.av
 Synopsys | Computational Mechanics & Meshing Intern 🎓 | Sunnyvale, CA | https://synopsys.avature.net/careers/JobDetail/19909
 Synopsys | R&D Engineering Intern 🎓 | Sunnyvale, CA | https://synopsys.avature.net/careers/JobDetail/20028
 Synopsys | S&D Design Intern - Computational Geometry | Boulder, CO | https://synopsys.avature.net/careers/JobDetail/20125
+Synopsys | Simulation and Analysis Design Intern | Canonsburg, PA | https://synopsys.avature.net/careers/JobDetail/20126
 Synopsys | Software Engineering Intern - Year in Industry | Horsham, UK | https://synopsys.avature.net/careers/JobDetail/19805
 T-Mobile | AI Engineer Intern | Bellevue, WA | https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737
 T-Mobile | AI Engineering Intern - IntentCX AI Agents Team | Bellevue, WA | https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639
@@ -387,6 +395,7 @@ TELUS Digital | Software Engineering Intern Co-op | Vancouver, BC, Canada | http
 TTM Technologies | Software Engineer Intern | Syracuse, NY | https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253
 Tactile Medical | Integration Engineer Intern | Minneapolis, MN | https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009
 Tactile Medical | Salesforce Software Engineer Intern | Minneapolis, MN | https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009
+TerraPower | AI Developer Intern - Finance | Bellevue, WA | https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009
 TerraPower | AI Developer Intern | Bellevue, WA | https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009
 TerraPower | Digital Twin Developer Intern | Bellevue, WA | https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009
 Tesla | CAE Engineer Intern - Drive Systems | Palo Alto, CA | https://www.tesla.com/careers/search/job/291767
