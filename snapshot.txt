@@ -134,6 +134,7 @@ Frazer-Nash Consultancy | Data Science & Software Engineer Intern | Leatherhead,
 Freddie Mac | Software Engineering and Data Intern | McLean, VA | https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892
 G-Research | Architecture and Innovation Software Engineer Intern | London, UK | https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891
 GM Financial | Robotic Process Automation Intern | Irving, TX | https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394
+GM Financial | Software Engineer Intern | Irving, TX | https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496
 Genentech | Computational Sciences Center of Excellence Intern - Analytics and Workflows 🎓 | South SF | https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Sciences-Center-of-Excellence--CsCOE----Analytics-and-Workflows--A-W-_202612-132040
 Genentech | Computational Sciences Intern - Center of Excellence 🎓 | South SF | https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742
 Genentech | Technical Development Intern - Pharma - Engineering and Computer Science Focus | South SF | https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Engineering-and-Computer-Science-Focus_202612-131522
@@ -178,7 +179,6 @@ Illumio | Engineering Intern - Architecture Platform | Sunnyvale, CA | https://j
 Illumio | Security Platforms Engineer Intern - Security Platforms | Sunnyvale, CA | https://jobs.ashbyhq.com/illumio/95bc7491-9b2f-493c-9297-e9cb36a63b45/application
 Infleqtion | Software Engineer Intern | Boulder, CO | https://apply.workable.com/infleqtion/j/C9C9A6A200/apply
 Infleqtion | Software Engineer Intern | Madison, WI | https://apply.workable.com/coldquanta/j/762CA7A812/apply
-Infleqtion | Software Engineer Intern | Madison, WI | https://apply.workable.com/infleqtion/j/762CA7A812/apply
 Integrate | Software Engineer Intern | Seattle, WA | https://jobs.ashbyhq.com/integrate/7681f59b-70c0-414b-96d9-ae8925cc2ed3/application
 Integration Innovation (i3) | Software Engineering Intern | Huntsville, AL | https://i3-corps.jibeapply.com/jobs/5819
 Intercept | Solutions Engineer Co-op | Toronto, ON, Canada | https://intercept.bamboohr.com/careers/49/
@@ -210,7 +210,7 @@ Marvell | AI Infrastructure Engineer Intern | Santa Clara, CA | https://marvell.
 Mastercard | Software Engineer Intern | Toronto, ON, Canada | https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619
 Mastercard | Software Engineer Intern | Vancouver, BC, Canada | https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620
 Mayo Clinic | Graduate Engineer Intern - Software Development | Rochester, MN | https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/392190
-McKesson | CMM Technology Intern | Columbus, OH | https://mckesson.wd3.myworkdayjobs.com/sourcer_on_req/job/USA-OH-Columbus/CMM-Technology-Intern---Summer-2027_JR0157549
+Medical Associates Clinic & Health Plans | IT AI Development Intern | Dubuque, IA | https://jobs.jobvite.com/mahealthcare/job/oxadBfwf
 Medpace | Software Development Co-op | Cincinnati, OH | https://careers.medpace.com/jobs/14082
 Melaleuca | Software Development Intern | Idaho Falls, ID | https://recruiting2.ultipro.com/MEL1001MEL/JobBoard/d5ffce96-7247-41c4-831b-454b3454c233/OpportunityDetail
 Mesirow | Software Developer Intern - IT | Chicago, IL | https://recruiting2.ultipro.com/mes1003mfac/JobBoard/69451223-cdce-4faf-9407-23a2cd5ac83b/OpportunityDetail
@@ -255,6 +255,7 @@ OCLC | Software Engineer Intern | Dublin, OH | https://oclc.wd1.myworkdayjobs.co
 OCLC | Software Engineer Intern | Dublin, OH | https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995
 OCLC | Software Engineer Intern | Dublin, OH | https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996
 Obsidian Entertainment | Gameplay Engineer Intern | Irvine, CA | https://obsidian.applytojob.com/apply/zxhj1ePGcR/Gameplay-Engineer-2027-Summer-Internship
+Oil-Dri Corporation of America | Application Delivery Intern | Chicago, IL | https://jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876
 OneEthos | Research and Development Intern | Remote in USA | https://job-boards.greenhouse.io/oneethos/jobs/4459193009
 OpenSesame | Software Engineer Intern | Remote in USA | https://boards.greenhouse.io/opensesame/jobs/8418272
 Overland AI | Software Engineering Intern | Seattle, WA | https://ats.rippling.com/overland-ai/jobs/37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e
@@ -301,7 +302,6 @@ Rivian and Volkswagen Group Technologies | Software Engineering Intern - Applica
 Rivian | Software Engineer Intern - AI Platform, Autonomy | Palo Alto, CA | https://careers.rivian.com/jobs/37339
 Robinhood | Software Engineer Intern - iOS | Menlo Park, CA | https://boards.greenhouse.io/robinhood/jobs/8417735
 Roblox | Software Engineer Intern - Engine | Vancouver, BC, Canada | https://careers.roblox.com/jobs/8386080
-Rocket Companies | Marketing Application Developer Intern | Detroit, MI | https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Marketing-Application-Developer-Intern---Summer-2027_R-084398
 Roku | AI Engineering Intern | Cambridge, UK | https://www.weareroku.com/jobs/8345947
 Roku | AI Engineering Intern | Manchester, UK | https://www.weareroku.com/jobs/8345954
 Roku | Software Engineer Intern | Cambridge, UK | https://www.weareroku.com/jobs/8345963
@@ -384,6 +384,7 @@ State of North Carolina | Application Development Intern | North Carolina | http
 Steel | Software Engineer Intern | Toronto, ON, Canada | https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c/application
 Synopsys | AI Engineering Intern | Mississauga, ON, Canada | https://synopsys.avature.net/careers/JobDetail/20043
 Synopsys | R&D Engineering Intern 🎓 | Sunnyvale, CA | https://synopsys.avature.net/careers/JobDetail/20028
+Synopsys | S&A Mechanical Intern | Canonsburg, PA | https://synopsys.avature.net/careers/JobDetail/20122
 Synopsys | S&D Design Intern - Computational Geometry | Boulder, CO | https://synopsys.avature.net/careers/JobDetail/20125
 Synopsys | Simulation and Analysis Design Intern | Canonsburg, PA | https://synopsys.avature.net/careers/JobDetail/20126
 Synopsys | Software Engineering Intern - Year in Industry | Horsham, UK | https://synopsys.avature.net/careers/JobDetail/19805
