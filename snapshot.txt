@@ -207,6 +207,8 @@ Intercontinental Exchange | Software Engineer Intern - Java | Jacksonville, FL |
 Intuitive Surgical | Manufacturing Software Engineer Intern | Sunnyvale, CA | https://jobs.smartrecruiters.com/Intuitive/744000167342199
 Intuitive Surgical | Software Engineer Intern | Sunnyvale, CA | https://jobs.smartrecruiters.com/Intuitive/744000167742699
 Invenergy | Applied AI Intern - Enterprise Analytics & AI | Chicago, IL | https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1
+Invesco | Early Career Engineering Intern | Atlanta, GA | https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1
+Invesco | Early Career Intern - Engineering | Atlanta, GA | https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341
 Investure | Software Engineer Intern | Charlottesville, VA | https://investure.bamboohr.com/careers/87/
 Jabil | Software Engineer Intern - Power Electronics | St. Petersburg, FL | https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637
 Javelin Global Commodities | Software Engineering Intern | London, UK | https://apply.workable.com/javelin-global-commodities/j/CAF64E75BF/apply
@@ -289,7 +291,6 @@ PTC | Creo Graphics Engineering Intern | Boston, MA | https://ptc.wd1.myworkdayj
 PTC | Full-Stack Engineer Intern - Cloud Data Management - CAD | Boston, MA | https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Software-Engineering-Intern--Summer-2027-_JR113015
 PTC | Software Engineer Intern | Boston, MA | https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Software-Engineer-Intern--Summer-2027-_JR112943
 Paccar | Software Development Intern | McKinney, TX | https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/
-Parallel Wireless | PHY Software Engineer Intern | Bristol, UK | https://jobs.lever.co/parallelwireless/d30be600-d1cd-4579-9875-ac70c72a4426/apply
 Parspec | Application Engineer Intern | San Mateo, CA | https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244/application
 Pason Systems | Software Developer Intern - Datahub | Calgary, AB, Canada | https://recruiting.ultipro.ca/PAS5000PASON/JobBoard/736c1025-c469-4ece-a487-4884545272a7/OpportunityDetail
 Pinterest | Software Engineer Intern | Remote in USA | https://www.pinterestcareers.com/jobs/
