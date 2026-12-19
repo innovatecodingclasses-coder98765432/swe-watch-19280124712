@@ -191,7 +191,6 @@ Hunt Oil Company | Application Developer Intern | Dallas, TX | https://fa-eqcd-s
 Hyundai Motor Company | UX Prototype Intern | Irvine, CA | https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-(Internship-Summer-2027)-CA-92618/1455403700/
 ICONIQ Capital | Engineering Intern | SF | https://job-boards.greenhouse.io/iconiqhandshake/jobs/8394060
 IDEMIA | Full Stack Software Engineer Intern | Eden Prairie, MN | https://uscareers-idemia.icims.com/jobs/8707/job
-ISO New England | Market Analysis Tool Intern - Market Analysis Tool 🎓 | Holyoke, MA | https://job-boards.greenhouse.io/studentinternships/jobs/4456528009
 Illinois Housing Development Authority | Software Engineer Intern | Chicago, IL | https://workforcenow.adp.com/job
 Illinois Tool Works | Software Engineer Intern | Fairmont, MN | https://itw.wd5.myworkdayjobs.com/external/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356
 Illinois Tool Works | Software or Computer Engineer Intern | Fairmont, MN | https://careers.itw.com/global/en/job/JR11356
@@ -404,7 +403,6 @@ State Street | Software Engineer Intern | Quincy, MA | https://statestreet.wd1.m
 State Street | Software Engineer Intern | Quincy, MA | https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238
 State Street | Software Engineer Intern | Quincy, MA | https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801241
 State of North Carolina | Application Development Intern | North Carolina | https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Application-Development-Intern_JR-129759
-Steel | Software Engineer Intern | Toronto, ON, Canada | https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c/application
 Synopsys | AI Engineering Intern | Mississauga, ON, Canada | https://synopsys.avature.net/careers/JobDetail/20043
 Synopsys | R&D Engineering Intern 🎓 | Sunnyvale, CA | https://synopsys.avature.net/careers/JobDetail/20028
 Synopsys | S&A Mechanical Intern | Canonsburg, PA | https://synopsys.avature.net/careers/JobDetail/20122
