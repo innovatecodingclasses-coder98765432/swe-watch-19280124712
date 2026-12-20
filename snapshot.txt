@@ -8,6 +8,7 @@ ASRC Federal | Software Development Intern - Data Applications | Aberdeen Provin
 ASRC Federal | Super Intelligence Engineering Intern | Aberdeen Proving Ground, MD | https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31988
 AVEVA | Software Developer Intern | Cambridge, UK | https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern---UK_R015082
 AVEVA | Software Developer Intern | Cambridge, UK | https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern--Core-AI----UK_R015084
+AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | https://jobs.smartrecruiters.com/AbbVie/3743990017553036
 Acuity Insurance | Software Engineer Intern | Remote in USA Sheboygan, WI | https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail
 Addepar | AI Engineer Intern | NYC | https://job-boards.greenhouse.io/addepar1/jobs/8927543002
 Addepar | Software Engineer Intern | Edinburgh, UK | https://job-boards.greenhouse.io/addepar1/jobs/8927507002
@@ -38,7 +39,6 @@ Amazon | Software Engineer Intern - AWS Database | United States | https://amazo
 Amazon | Software Engineer Intern - Machine Learning/Automated Reasoning | 9 locations Boston, MA Seattle, WA Austin, TX Irvine, CA Arlington County, Arlington, VA NYC Bellevue, WA Sunnyvale, CA San Diego, CA | https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027
 Amazon | Software Engineer Intern | Redmond, WA | https://amazon.jobs/en/jobs/10587999/software-development-engineer-intern-amazon-leo-summer-2027-usa
 Amtrak | System Engineer Intern | Wilmington, DE | https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/
-Anduril | Business Operations Engineer Intern | Ashville, OH Costa Mesa, CA | https://boards.greenhouse.io/andurilindustries/jobs/5271672007
 Anduril | Business Systems Engineer Intern | Costa Mesa, CA | https://boards.greenhouse.io/andurilindustries/jobs/5300647007
 Anduril | Software Engineer Intern - Connected Warfare | Washington, DC | https://boards.greenhouse.io/andurilindustries/jobs/5275839007
 Apex | Software Engineering Operating Systems Intern | LA | https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915/application
