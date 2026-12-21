@@ -209,7 +209,6 @@ Javelin Global Commodities | Software Engineering Intern | London, UK | https://
 Javelin Global Commodities | Software Engineering Intern | London, UK | https://apply.workable.com/javelin-global-commodities/j/E8A0DF125D/apply
 KPMG | AI Builder Intern/Co-op | 4 locations Montreal, QC, Canada Toronto, ON, Canada Calgary, AB, Canada Vancouver, BC, Canada | https://careers.kpmg.ca/jobs/38679
 Kentucky Farm Bureau | Application Programmer Analyst Intern | Louisville, KY | https://careers-kyfb.icims.com/jobs/2482/job
-Legence | Software Development Intern - Summer 2027 | Long Beach, CA | https://jobs.dayforcehcm.com/en-US/legence/studentportal/jobs/35127
 Lifeway | Front-End Engineer Intern | Nashville, TN Remote in USA | https://hq-lifeway.icims.com/jobs/27216/job
 Lifeway | Software Engineer Intern - Full Stack - Back-End | Remote in USA | https://hq-lifeway.icims.com/jobs/27217/job
 Lightmatter | Data & AI Platform Intern 🎓 | Boston, MA | https://boards.greenhouse.io/lightmatter/jobs/5474807008
@@ -219,7 +218,6 @@ Lucid Motors | Infotainment Software Intern | Newark, CA | https://lucidmotors.c
 Lux Aeterna | Software Engineer Intern - Ground & Operations | Denver, CO | https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations
 M&T Bank | Technology Intern | Buffalo, NY | https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627
 Mackenzie Investments | Investment Management Intern - AI Fixed Income | Montreal, QC, Canada | https://careersen-mackenzieinvestments.icims.com/jobs/6844/job
-ManTech | C++ Developer Intern | Lexington Park, MD | https://mantech.avature.net/en_US/careers/JobDetail/67268
 Marmon Holdings | AI Development Intern - Data Services | Chicago, IL | https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1
 Marmon Holdings | AI Development Intern - Data Services | Chicago, IL | https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460
 Marvell | AI Infrastructure Engineer Intern | Santa Clara, CA | https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829
@@ -339,7 +337,6 @@ Royal Bank of Canada | Technology & Operations Developer Co-op - Software Develo
 Royal Bank of Canada | Technology & Operations Developer Co-op - Software Developer | 5 locations Montreal, QC, Canada Toronto, ON, Canada Calgary, AB, Canada Vancouver, BC, Canada Halifax Regional Municipality, NS, Canada | https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-1
 Royal Bank of Canada | Technology Intern - Developer | Toronto, ON, Canada | https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-1
 Royal Bank of Canada | Wealth Management Intern - Technology/Developer | Toronto, ON, Canada Vancouver, BC, Canada | https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-2
-Royal Bank of Canada | Wealth Management Technology/Developer Intern | Toronto, ON, Canada Vancouver, BC, Canada | https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752
 Rubrik | Software Engineer Intern - Summer 2027 | Palo Alto, CA | https://www.rubrik.com/company/careers/departments/job.8187334
 Ryan | Application Development Intern - Application Development | Burlington, VT | https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Burlington/Summer-2027-Intern--Application-Development_R0020810-1
 Ryan | Software Engineer Intern | North York, ON, Canada | https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/North-York/Summer-2027-Intern--Software-Engineering_R0020807-1
@@ -351,8 +348,6 @@ SOTI | Software Developer Intern | Mississauga, ON, Canada | https://soti.wd3.my
 SOTI | Software Developer Intern | Mississauga, ON, Canada | https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10718
 SOTI | Software Developer Intern | Mississauga, ON, Canada | https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027---12-months-_R10677
 SPS Commerce | Software Engineer Intern | Minneapolis, MN | https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621
-Salesforce | AI Builder Intern | NYC | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1
-Salesforce | AI Builder Intern | NYC | https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300
 SambaNova Systems | Runtime Engineer Intern | Austin, TX San Jose, CA | https://sambanova.ai/sambanova-available-positions/
 Samsung Research America | 2027 Spring/Summer Intern - Memory and Personalization 🎓 | Mountain View, CA | https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002
 Samsung Research America | Software Engineer Intern - Knox Security 🎓 | Mountain View, CA | https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002
@@ -397,7 +392,6 @@ State of North Carolina | Application Development Intern | North Carolina | http
 Synopsys | AI Engineering Intern | Mississauga, ON, Canada | https://synopsys.avature.net/careers/JobDetail/20043
 Synopsys | R&D Engineering Intern 🎓 | Sunnyvale, CA | https://synopsys.avature.net/careers/JobDetail/20028
 Synopsys | S&A Mechanical Intern | Canonsburg, PA | https://synopsys.avature.net/careers/JobDetail/20122
-Synopsys | S&D Design Intern - Computational Geometry | Boulder, CO | https://synopsys.avature.net/careers/JobDetail/20125
 Synopsys | Simulation and Analysis Design Intern | Canonsburg, PA | https://synopsys.avature.net/careers/JobDetail/20126
 Synopsys | Software Engineering Intern - Year in Industry | Horsham, UK | https://synopsys.avature.net/careers/JobDetail/19805
 T-Mobile | AI Engineer Intern | Bellevue, WA | https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737
