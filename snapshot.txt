@@ -14,6 +14,7 @@ Addepar | AI Engineer Intern | NYC | https://job-boards.greenhouse.io/addepar1/j
 Addepar | Software Engineer Intern | Edinburgh, UK | https://job-boards.greenhouse.io/addepar1/jobs/8927507002
 Addepar | Software Engineer Intern | NYC | https://job-boards.greenhouse.io/addepar1/jobs/8927531002
 Adobe | Design Engineer Intern | SF San Jose, CA | https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616
+AeroVironment | Software Engineer Intern | Simi Valley, CA | https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620
 AeroVironment | Software Quality Assurance Engineering Intern | Melbourne, FL | https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586
 Aggreko | Software Engineer Intern | Glasgow, UK | https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Software-Engineering-Intern--Summer-2027_JR22790
 Air Space Intelligence | Software Engineer Intern | Boston, MA | https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018/application
@@ -74,7 +75,6 @@ Boston Dynamics | Software Engineer Intern - Multiple Teams 🎓 | Waltham, MA |
 Bristol Myers Squibb | Data Science Intern - Data Science - Pharmacometric Programming 🎓 | Cambridge, MA Princeton, NJ | https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303
 Burns Engineering | Software Engineer Intern | Pittsburgh, PA | https://www.burns-group.com/careers/current-openings/
 CACI | Application Developer Intern | King George, VA | https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149
-CACI | Software Development/Engineer Intern | Remote in USA | https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752
 CACI | Software Engineer Intern - Summer 2027 | Sarasota, FL | https://caci.wd1.myworkdayjobs.com/external/job/Sarasota-FL-US/Software-Engineering-Intern---Summer-2027_332618
 CAS | Cheminformatics Scientist Intern | Columbus, OH | https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail
 CAS | Technology Intern - Databases | Columbus, OH | https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail
@@ -150,6 +150,7 @@ G-Research | Architecture and Innovation Software Engineer Intern | London, UK |
 GM Financial | Robotic Process Automation Intern | Irving, TX | https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394
 GM Financial | Software Engineer Intern | Irving, TX | https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496
 Garda Capital Partners | Software Engineer Intern - C# | Wayzata, MN | https://job-boards.greenhouse.io/gardacp/jobs/6238021004
+Genentech | Bioanalytical Sciences Intern - RBIO Project Management & AI Operations | South SF | https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1
 Genentech | Computational Sciences Center of Excellence Intern - Analytics and Workflows 🎓 | South SF | https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Sciences-Center-of-Excellence--CsCOE----Analytics-and-Workflows--A-W-_202612-132040
 Genentech | Computational Sciences Intern - Center of Excellence 🎓 | South SF | https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742
 Genentech | Technical Development Intern - Pharma - Engineering and Computer Science Focus | South SF | https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Engineering-and-Computer-Science-Focus_202612-131522
@@ -186,6 +187,8 @@ Hyundai Motor Company | UX Prototype Intern | Irvine, CA | https://careers-ameri
 ICONIQ Capital | Engineering Intern | SF | https://job-boards.greenhouse.io/iconiqhandshake/jobs/8394060
 IDEMIA | Full Stack Software Engineer Intern | Eden Prairie, MN | https://uscareers-idemia.icims.com/jobs/8707/job
 Illinois Housing Development Authority | Software Engineer Intern | Chicago, IL | https://workforcenow.adp.com/job
+Illinois Tool Works | Software Development Intern | 17 locations Pennsylvania Delaware Washington, DC Vermont Connecticut Florida New Hampshire South Carolina Georgia Virginia Rhode Island NYC Maryland Massachusetts North Carolina New Jersey Louisiana | https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781
+Illinois Tool Works | Software Development Intern | Florida | https://careers.itw.com/global/en/job/JR11781
 Illinois Tool Works | Software Engineer Intern | Fairmont, MN | https://itw.wd5.myworkdayjobs.com/external/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356
 Illinois Tool Works | Software or Computer Engineer Intern | Fairmont, MN | https://careers.itw.com/global/en/job/JR11356
 Illumio | Engineering Intern - Architecture Platform | Sunnyvale, CA | https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293/application
@@ -193,8 +196,6 @@ Illumio | Security Platforms Engineer Intern - Security Platforms | Sunnyvale, C
 Infleqtion | Software Engineer Intern | Boulder, CO | https://apply.workable.com/infleqtion/j/C9C9A6A200/apply
 Integration Innovation (i3) | Software Engineering Intern | Huntsville, AL | https://i3-corps.jibeapply.com/jobs/5819
 Intercept | Solutions Engineer Co-op | Toronto, ON, Canada | https://intercept.bamboohr.com/careers/49/
-Intercontinental Exchange | Integration Intern | Jacksonville, FL | https://ice.jibeapply.com/jobs/14071
-Intercontinental Exchange | Software Engineer Intern - Java | Jacksonville, FL | https://ice.jibeapply.com/jobs/14078
 Intuitive Surgical | Manufacturing Software Engineer Intern | Sunnyvale, CA | https://jobs.smartrecruiters.com/Intuitive/744000167342199
 Invenergy | Applied AI Intern - Enterprise Analytics & AI | Chicago, IL | https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1
 Invesco | Early Career Engineering Intern | Atlanta, GA | https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1
