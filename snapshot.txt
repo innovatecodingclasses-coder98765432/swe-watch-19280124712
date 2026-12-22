@@ -96,6 +96,7 @@ Carnegie Mellon University | Enabling Mission Capability at Scale Intern | Pitts
 Celestica | AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence | Ontario, Canada | https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/
 Celestica | Student Intern - Software & Hardware Engineer | Austin, TX | https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/
 Cencora | IT Software Development Intern | Conshohocken, PA | https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039
+Centrica | Technology Intern | Reading, UK | https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Technology-Summer-Intern_R0093714
 Chatham Financial | Software Engineer Intern | Denver, CO | https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Denver/XMLNAME-2027-Software-Engineering-Intern_R-100349
 Chatham Financial | Software Engineer Intern | Kennett Square, PA | https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Kennett-Square/XMLNAME-2027-Software-Engineering-Intern_R-100348
 CoServ | Software Engineer Intern | Corinth, TX | https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail
@@ -212,7 +213,6 @@ Lucid Motors | IT AI Engineering Intern | Newark, CA | https://lucidmotors.com/c
 Lucid Motors | Infotainment Software Intern | Newark, CA | https://lucidmotors.com/careers/search/5290921007
 M&T Bank | Technology Intern | Buffalo, NY | https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627
 Mackenzie Investments | Investment Management Intern - AI Fixed Income | Montreal, QC, Canada | https://careersen-mackenzieinvestments.icims.com/jobs/6844/job
-ManTech | C/C++ Developer Intern | Lexington Park, MD | https://mantech.avature.net/en_US/careers/JobDetail/67703
 Marmon Holdings | AI Development Intern - Data Services | Chicago, IL | https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1
 Marmon Holdings | AI Development Intern - Data Services | Chicago, IL | https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460
 Marvell | AI Infrastructure Engineer Intern | Santa Clara, CA | https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829
@@ -272,6 +272,7 @@ Oil-Dri Corporation of America | Application Delivery Intern | Chicago, IL | htt
 Oil-Dri Corporation of America | Application Delivery Intern | Chicago, IL | https://jobs.dayforcehcm.com/en-US/odc/jobboards/jobs/12878
 OpenSesame | Software Engineer Intern | Remote in USA | https://boards.greenhouse.io/opensesame/jobs/8418272
 Overland AI | Software Engineering Intern | Seattle, WA | https://ats.rippling.com/overland-ai/jobs/37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e
+PNC Financial Services | Technology Undergraduate Intern | 6 locations Cleveland, OH Birmingham, AL Dallas, TX Pittsburgh, PA Phoenix, AZ Denver, CO | https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1
 PQShield | Software Engineer Intern | Oxford, UK | https://pqshield.com/careers/apply/5049820101
 PTC | Arena Engineering Intern | San Mateo, CA | https://ptc.wd1.myworkdayjobs.com/ptc/job/USA-San-Mateo-CA/Arena-Engineering-Intern_JR112955
 PTC | Creo Core Geometry Intern | Boston, MA | https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Core-Geometry-Intern--Summer-2027-_JR112959
@@ -387,8 +388,6 @@ Synopsys | R&D Engineering Intern 🎓 | Sunnyvale, CA | https://synopsys.avatur
 Synopsys | S&A Mechanical Intern | Canonsburg, PA | https://synopsys.avature.net/careers/JobDetail/20122
 Synopsys | Simulation and Analysis Design Intern | Canonsburg, PA | https://synopsys.avature.net/careers/JobDetail/20126
 Synopsys | Software Engineering Intern - Year in Industry | Horsham, UK | https://synopsys.avature.net/careers/JobDetail/19805
-T-Mobile | AI Engineer Intern | Bellevue, WA | https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737
-T-Mobile | AI Engineering Intern - IntentCX AI Agents Team | Bellevue, WA | https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639
 T-Mobile | AI Product Innovation Intern 🎓 | Bellevue, WA | https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135
 T.D. Williamson | Software Engineer Intern | Tulsa, OK | https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Engineering-Intern---Summer-2027_REQ-04014
 TD Bank | Technology Industry Placement Intern | Belfast, UK | https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Technology-Industry-Placement---Belfast--12-Month-Placement-_R_1528160
