@@ -47,6 +47,7 @@ Arrowstreet Capital | Software Engineer Intern | Boston, MA | https://arrowstree
 Asana | Software Engineer Intern | Vancouver, BC, Canada | https://www.asana.com/jobs/apply/8443370
 Ascend Learning | Software Engineer Intern | Leawood, KS | https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/
 Atoms | Software Engineer Intern | 5 locations Seattle, WA SF LA NYC Mountain View, CA | https://job-boards.greenhouse.io/cssmerge/jobs/8963704002
+BDO Canada | Technical Consulting Co-op Intern - Multiple Teams | 6 locations Toronto, ON, Canada Calgary, AB, Canada Oakville, ON, Canada Ottawa, ON, Canada Vancouver, BC, Canada Halifax Regional Municipality, NS, Canada | https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558
 BNSF Railway | Tech Intern | Remote in USA Fort Worth, TX | https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/
 Baird | Automation & AI Solutions Intern | Milwaukee, WI | https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Automation---AI-Solutions--Milwaukee--WI-_R20261262-1
 Bandwidth | Software Engineer Intern | Raleigh, NC | https://job-boards.greenhouse.io/bandwidth/jobs/8414426
@@ -218,7 +219,6 @@ Mackenzie Investments | Investment Management Intern - AI Fixed Income | Montrea
 Marmon Holdings | AI Development Intern - Data Services | Chicago, IL | https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1
 Marmon Holdings | AI Development Intern - Data Services | Chicago, IL | https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460
 Marvell | AI Infrastructure Engineer Intern | Santa Clara, CA | https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829
-Mastercard | Software Engineer Intern | Toronto, ON, Canada | https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619
 Mayo Clinic | Graduate Engineer Intern - Software Development | Rochester, MN | https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/392190
 Medical Associates Clinic & Health Plans | IT AI Development Intern | Dubuque, IA | https://jobs.jobvite.com/mahealthcare/job/oxadBfwf
 Medpace | Software Development Co-op | Cincinnati, OH | https://careers.medpace.com/jobs/14082
@@ -436,6 +436,7 @@ University Corporation for Atmospheric Research | Student Intern | Remote in USA
 Unum Group | IT Intern | Chattanooga, TN Columbia, SC Portland, ME | http://unum.wd1.myworkdayjobs.com/External/job/Chattanooga-Tennessee-USA/IT-Intern--Summer-2027-_836795
 Veeva Systems | Software Engineer Intern | Boston, MA | https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2/apply
 Veeva Systems | Software Engineer Intern | Pleasanton, CA | https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7/apply
+Veolia | Manufacturing Software Engineer Intern | Boulder, CO | https://jobs.smartrecruiters.com/Veolia/744000168774989
 Vertiv | AI Intern | Westerville, OH Fort Lauderdale, FL Huntsville, AL | https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286620
 Vertiv | AI Intern | Westerville, OH Fort Lauderdale, FL Huntsville, AL | https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286621
 Vertiv | Software Engineering Placement Student Intern | Londonderry, UK | https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284865
