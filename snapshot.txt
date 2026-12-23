@@ -44,10 +44,8 @@ Anduril | Software Engineer Intern - Connected Warfare | Washington, DC | https:
 Apex | Software Engineering Operating Systems Intern | LA | https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915/application
 Aptima | Software Engineer Intern | Fairborn, OH | https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662
 Arrowstreet Capital | Software Engineer Intern | Boston, MA | https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Software-Engineer-Intern--Summer-2027_R1561
-Arthrex | 3D Application Developer Intern | Naples, FL | https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/
 Asana | Software Engineer Intern | Vancouver, BC, Canada | https://www.asana.com/jobs/apply/8443370
 Ascend Learning | Software Engineer Intern | Leawood, KS | https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/
-AstraZeneca | Research Assistant Intern - AI Drug Discovery in Preclinical Hematology | Cambridge, MA | https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232
 Atoms | Software Engineer Intern | 5 locations Seattle, WA SF LA NYC Mountain View, CA | https://job-boards.greenhouse.io/cssmerge/jobs/8963704002
 BNSF Railway | Tech Intern | Remote in USA Fort Worth, TX | https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/
 Baird | Automation & AI Solutions Intern | Milwaukee, WI | https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Automation---AI-Solutions--Milwaukee--WI-_R20261262-1
@@ -401,7 +399,6 @@ TTM Technologies | Software Engineer Intern | Syracuse, NY | https://ttmtech.wd5
 Tactile Medical | Integration Engineer Intern | Minneapolis, MN | https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009
 Tactile Medical | Salesforce Software Engineer Intern | Minneapolis, MN | https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009
 TerraPower | AI Developer Intern | Bellevue, WA | https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009
-TerraPower | Digital Twin Developer Intern | Bellevue, WA | https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009
 Tesla | CAE Engineer Intern - Drive Systems | Palo Alto, CA | https://www.tesla.com/careers/search/job/291767
 Tesla | Content Integration Engineer Intern - Vehicle Firmware | Palo Alto, CA | https://www.tesla.com/careers/search/job/292993
 Tesla | Mobile Applications Intern - Automated Diagnostics | Palo Alto, CA | https://www.tesla.com/careers/search/job/292512
