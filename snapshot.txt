@@ -79,6 +79,7 @@ CACI | Software Engineer Intern - Summer 2027 | Sarasota, FL | https://caci.wd1.
 CAS | Cheminformatics Scientist Intern | Columbus, OH | https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail
 CAS | Technology Intern - Databases | Columbus, OH | https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail
 CAS | Technology Intern - Software Engineering | Columbus, OH | https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail
+CLO Virtual Fashion | R&D Intern 🎓 | United States | https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply
 CYLNDR Studios | Junior Developer Intern | Durham, NC NYC | https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153
 Cadence Design Systems | Software Engineer Intern | Edinburgh, UK | https://cadence.wd1.myworkdayjobs.com/External_Careers/job/EDINBURGH-01/Intern-Software-Engineer--Summer-2027--Three-Month-Duration----_R57170
 Cadence Design Systems | Software Engineer Intern | Edinburgh, UK | https://cadence.wd1.myworkdayjobs.com/External_Careers/job/EDINBURGH-01/Intern-Software-Engineer--Summer-2027--Three-Month-Duration-_R57171-1
@@ -384,12 +385,10 @@ State Street | Software Engineer Intern | Quincy, MA | https://statestreet.wd1.m
 State Street | Software Engineer Intern | Quincy, MA | https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238
 State Street | Software Engineer/AI Engineering Technology Intern | Boston, MA Quincy, MA | https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460
 State of North Carolina | Application Development Intern | North Carolina | https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Application-Development-Intern_JR-129759
-Synopsys | AI Engineering Intern | Mississauga, ON, Canada | https://synopsys.avature.net/careers/JobDetail/20043
 Synopsys | Computational Mechanics & Meshing Intern 🎓 | Sunnyvale, CA | https://synopsys.avature.net/careers/JobDetail/19909
 Synopsys | DME Intern | Exton, PA | https://synopsys.avature.net/careers/JobDetail/19985
 Synopsys | R&D Engineering Intern 🎓 | Sunnyvale, CA | https://synopsys.avature.net/careers/JobDetail/20028
 Synopsys | S&A Mechanical Intern | Canonsburg, PA | https://synopsys.avature.net/careers/JobDetail/20122
-Synopsys | Simulation and Analysis Design Intern | Canonsburg, PA | https://synopsys.avature.net/careers/JobDetail/20126
 Synopsys | Software Engineering Intern - Year in Industry | Horsham, UK | https://synopsys.avature.net/careers/JobDetail/19805
 T.D. Williamson | Software Engineer Intern | Tulsa, OK | https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Engineering-Intern---Summer-2027_REQ-04014
 TD Bank | Technology Industry Placement Intern | Belfast, UK | https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Technology-Industry-Placement---Belfast--12-Month-Placement-_R_1528160
