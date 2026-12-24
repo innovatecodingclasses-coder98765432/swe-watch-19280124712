@@ -72,6 +72,7 @@ Booz Allen | Software Developer Intern 🎓 | McLean, VA | https://bah.wd1.mywor
 Boston Dynamics | Software Engineer Intern - Multiple Teams | Waltham, MA | https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549
 Boston Dynamics | Software Engineer Intern - Multiple Teams 🎓 | Waltham, MA | https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--General-Software---Logistics-Robotics--Stretch-Team_R3548
 Bristol Myers Squibb | Data Science Intern - Data Science - Pharmacometric Programming 🎓 | Cambridge, MA Princeton, NJ | https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303
+Brooklyn Public Library | Web Applications Intern - Web Applications | Brooklyn, NY | https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL/job/Central-Library/SUNY-Summer-Intern--WebApps-_JR2026-438
 Burns Engineering | Software Engineer Intern | Pittsburgh, PA | https://www.burns-group.com/careers/current-openings/
 CACI | Application Developer Intern | King George, VA | https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149
 CACI | Configuration Control/Data Management Co-op - Spring & Summer 2027 | Danbury, CT | https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005
@@ -277,7 +278,6 @@ Oil-Dri Corporation of America | Application Delivery Intern | Chicago, IL | htt
 Oil-Dri Corporation of America | Application Delivery Intern | Chicago, IL | https://jobs.dayforcehcm.com/en-US/odc/jobboards/jobs/12878
 OpenSesame | Software Engineer Intern | Remote in USA | https://boards.greenhouse.io/opensesame/jobs/8418272
 Overland AI | Software Engineering Intern | Seattle, WA | https://ats.rippling.com/overland-ai/jobs/37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e
-PNC Financial Services | Technology Undergraduate Intern | 6 locations Cleveland, OH Birmingham, AL Dallas, TX Pittsburgh, PA Phoenix, AZ Denver, CO | https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1
 PQShield | Software Engineer Intern | Oxford, UK | https://pqshield.com/careers/apply/5049820101
 PTC | Arena Engineering Intern | San Mateo, CA | https://ptc.wd1.myworkdayjobs.com/ptc/job/USA-San-Mateo-CA/Arena-Engineering-Intern_JR112955
 PTC | Creo Core Geometry Intern | Boston, MA | https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Core-Geometry-Intern--Summer-2027-_JR112959
@@ -295,6 +295,7 @@ PricewaterhouseCoopers (PwC) | Tax Technology Enabled Delivery Co-op - Non-Cpa |
 Proofpoint | AI Integration Intern | Toronto, ON, Canada | https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Toronto-Canada/AI-Integration-Intern_R15131
 Proofpoint | Software Engineer Intern | Sunnyvale, CA | https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1
 Proofpoint | Software Engineer Intern | Toronto, ON, Canada Pittsburgh, PA Draper, UT | https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093
+Public Service Enterprise Group | IT Intern - EAPS Integration | Newark, NJ | https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/
 Qualcomm | Embedded Software Engineering Intern - Interim Engineering Intern - Systems | Markham, ON, Canada | https://qualcomm.eightfold.ai/careers/job/446722433802
 Qualcomm | GPU Compiler Development Intern - Interim Engineering Intern - HW | Markham, ON, Canada | https://qualcomm.eightfold.ai/careers/job/446722198182
 Quest Analytics | Software Engineer Intern - C# - ASP.NET | Overland Park, KS | https://jobs.lever.co/questanalytics/8e5758b7-6945-4c22-9f89-3d029ca9716f/apply
