@@ -82,7 +82,6 @@ Bristol Myers Squibb | Data Science Intern - Data Science - Pharmacometric Progr
 Brooklyn Public Library | Web Applications Intern - Web Applications | Brooklyn, NY | https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL/job/Central-Library/SUNY-Summer-Intern--WebApps-_JR2026-438
 CACI | Application Developer Intern | King George, VA | https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149
 CACI | Configuration Control/Data Management Co-op - Spring & Summer 2027 | Danbury, CT | https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005
-CACI | Software Engineer Intern - Summer 2027 | Sarasota, FL | https://caci.wd1.myworkdayjobs.com/external/job/Sarasota-FL-US/Software-Engineering-Intern---Summer-2027_332618
 CAS | Cheminformatics Scientist Intern | Columbus, OH | https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail
 CAS | Technology Intern - Databases | Columbus, OH | https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail
 CAS | Technology Intern - Software Engineering | Columbus, OH | https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail
@@ -105,7 +104,6 @@ Carnegie Mellon University | Enabling Mission Capability at Scale Intern | Pitts
 Celestica | AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence | Ontario, Canada | https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/
 Celestica | Student Intern - Software & Hardware Engineer | Austin, TX | https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/
 Centrica | Technology Intern | Reading, UK | https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Technology-Summer-Intern_R0093714
-Chatham Financial | Software Engineer Intern | Denver, CO | https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Denver/XMLNAME-2027-Software-Engineering-Intern_R-100349
 Chatham Financial | Software Engineer Intern | Kennett Square, PA | https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Kennett-Square/XMLNAME-2027-Software-Engineering-Intern_R-100348
 CoServ | Software Engineer Intern | Corinth, TX | https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail
 Collaborative Robotics | Software Engineer Intern - Agentic Robotics 🎓 | Santa Clara, CA | https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application
@@ -177,7 +175,6 @@ GlobalFoundries | Tapeout Engineering Business Products & Engineer Intern | Aust
 GoFundMe | Software Engineer Intern | SF | https://job-boards.greenhouse.io/gofundme/jobs/8380406
 Goaly | Applied AI Engineer Intern | Palo Alto, CA | https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application
 Goldman Sachs | Summer Analyst Intern - Multiple Teams | Albany, NY | https://higher.gs.com/roles/189373
-Great American Insurance Company | Data Application Engineer Intern | Cincinnati, OH | https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Data-Application-Development-Intern---Summer-2027_R9796
 Great American Insurance Company | Extreme Programming Engineer Intern | Cincinnati, OH | https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Extreme-Programming-Engineer-Intern---Summer-2027_R9821
 GreenLancer | Software Engineer Intern - Summer 2027 Internship | Detroit, MI | https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc
 Guardant Health | AI/Data Science Intern | Palo Alto, CA | https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1
@@ -242,7 +239,6 @@ Lockheed Martin | Cyber Software Engineer Intern - Space | Herndon, VA | https:/
 Lockheed Martin | Engineering Intern - RMS Core | Mt Laurel Township, NJ | https://lockheedmartin.eightfold.ai/careers/job/996478131488
 Lockheed Martin | Software Engineer Intern - RMS Core | Orlando, FL | https://lockheedmartin.eightfold.ai/careers/job/996478758564
 Lockheed Martin | Software Engineer Intern - RMS Core | Orlando, FL | https://lockheedmartin.eightfold.ai/careers/job/996478761923
-Lockheed Martin | Software Engineer Intern - Simulation, RMS Core | Orlando, FL | https://lockheedmartin.eightfold.ai/careers/job/996478289395
 Lockheed Martin | Software Engineer Intern - Space | Littleton, CO | https://lockheedmartin.eightfold.ai/careers/job/996477854794
 Lockheed Martin | Software Engineer Intern - Technical, Space | Herndon, VA | https://lockheedmartin.eightfold.ai/careers/job/996477645556
 Lucid Motors | ADAS Platform Tools Intern 🎓 | Newark, CA | https://lucidmotors.com/careers/search/5290796007
@@ -438,7 +434,6 @@ State Street | Software Engineer/AI Engineering Technology Intern | Boston, MA Q
 State of North Carolina | Application Development Intern | North Carolina | https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Application-Development-Intern_JR-129759
 Summit Credit Union | Software/Application Engineer Intern | Cottage Grove, WI | https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail
 Synopsys | Computational Mechanics & Meshing Intern 🎓 | Sunnyvale, CA | https://synopsys.avature.net/careers/JobDetail/19909
-Synopsys | S&A Mechanical Intern | Canonsburg, PA | https://synopsys.avature.net/careers/JobDetail/20122
 Synopsys | Software Engineering Intern - Year in Industry | Horsham, UK | https://synopsys.avature.net/careers/JobDetail/19805
 T.D. Williamson | Software Engineer Intern | Tulsa, OK | https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Engineering-Intern---Summer-2027_REQ-04014
 TD Bank | Technology Industry Placement Intern | Belfast, UK | https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Technology-Industry-Placement---Belfast--12-Month-Placement-_R_1528160
