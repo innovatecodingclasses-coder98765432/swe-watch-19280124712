@@ -151,7 +151,6 @@ Enovation Controls | Manufacturing Software Engineer Intern | Tulsa, OK | https:
 Entegris | Filtration Portfolio Automation Intern | Billerica, MA | https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Billerica-MA/Filtration-Portfolio-Automation-Intern_REQ-15840
 Esri | Software Engineer Intern | St. Louis, MO | https://job-boards.greenhouse.io/studentprogram/jobs/5286753007
 Evolve Technology | Front-End Software Engineer Intern | Waltham, MA | https://apply.workable.com/evolv-technology/j/164E81E772/apply
-FUTO | Software Engineer Intern | Austin, TX | https://jobs.lever.co/futo-org/7dd9877a-9009-408d-aa50-623cd5153f70/apply
 Faith Technologies | AI Engineer Intern | Menasha, WI | https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516
 Farm Bureau Financial Services | Information Technology Intern | West Des Moines, IA | https://fbfs.csod.com/ux/ats/careersite/1/requisition/6816/application
 Figure | Middleware Intern | San Jose, CA | https://job-boards.greenhouse.io/figureai/jobs/4736967006
@@ -458,6 +457,7 @@ Southern First Bank | Development/Programming Intern | Greenville, SC | https://
 Southwest Power Pool | IT Corporate Applications Internship - Programmer/Developer | Little Rock, AR | https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail
 Southwest Power Pool | Operations Developer Intern | Little Rock, AR | https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail
 Sphere Entertainment Co. | Technology Operations Graduate Student Associate Intern | Burbank, CA | https://www.sphereentertainmentco.com/job/5321548007
+Spotlight | Software Development Intern | Kansas City, MO | https://careers.spotlightar.com/jobs/751591-software-development-intern
 Stand Insurance | Applied Science Software Engineer Intern | SF | https://jobs.ashbyhq.com/standinsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58/application
 Staples | Full Stack Software Engineer Intern 🎓 | Austin, TX | https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77145
 Staples | Marketing Technology Software Engineer Intern | Framingham, MA | https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77119
