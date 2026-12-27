@@ -169,7 +169,6 @@ Freddie Mac | Software Engineering and Data Intern | McLean, VA | https://freddi
 G-Research | Architecture and Innovation Software Engineer Intern | London, UK | https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891
 GM Financial | Robotic Process Automation Intern | Irving, TX | https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394
 GM Financial | Software Engineer Intern | Irving, TX | https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496
-Garda Capital Partners | Software Engineer Intern - C# | Wayzata, MN | https://job-boards.greenhouse.io/gardacp/jobs/6238021004
 Genentech | Bioanalytical Sciences Intern - RBIO Project Management & AI Operations | South SF | https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1
 Genentech | Computational Sciences Center of Excellence Intern - Analytics and Workflows 🎓 | South SF | https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Sciences-Center-of-Excellence--CsCOE----Analytics-and-Workflows--A-W-_202612-132040
 Genentech | Computational Sciences Intern - Center of Excellence 🎓 | South SF | https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742
@@ -245,7 +244,6 @@ Investment Company Institute | Software Development & CRM Engineer Intern | Wash
 Investure | Software Engineer Intern | Charlottesville, VA | https://investure.bamboohr.com/careers/87/
 JPL | Interactive / Web Development Intern | Harrisburg, PA | https://jpl.applytojob.com/apply/ytnDdZoKkO/Interactive-Web-Development-Intern-Summer-2027
 Jabil | Software Engineer Intern - Power Electronics | St. Petersburg, FL | https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637
-Javelin Global Commodities | Software Engineering Intern | London, UK | https://apply.workable.com/javelin-global-commodities/j/CAF64E75BF/apply
 Javelin Global Commodities | Software Engineering Intern | London, UK | https://apply.workable.com/javelin-global-commodities/j/E8A0DF125D/apply
 KPMG | AI Builder Intern/Co-op | 4 locations Montreal, QC, Canada Toronto, ON, Canada Calgary, AB, Canada Vancouver, BC, Canada | https://careers.kpmg.ca/jobs/38679
 Kentucky Farm Bureau | Application Programmer Analyst Intern | Louisville, KY | https://careers-kyfb.icims.com/jobs/2482/job
@@ -314,8 +312,6 @@ Nex | Software Engineer Intern - Sports & Fitness - Game Development | San Jose,
 Nightwing Intelligence Solutions | Software Developer Intern/Co-op | Huntsville, AL | https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348
 NinjaHoldings | Software Engineer Intern | Chicago, IL | https://ninjaholdings.breezy.hr/p/23a015fea536/apply
 Nintendo | Software Engineer Intern - Audio | Redmond, WA | https://careers.nintendo.com/
-Nintendo | Software Engineer Intern - CPU Debugger - NTD | Redmond, WA | https://careers.nintendo.com/
-Nintendo | Software Engineer Intern - CPU Profiler | Redmond, WA | https://careers.nintendo.com/
 Nintendo | Software Engineer Intern - Connectivity | Redmond, WA | https://careers.nintendo.com/
 Nintendo | Software Engineer Intern - Graphics | Redmond, WA | https://careers.nintendo.com/
 Nintendo | Software Engineer Intern - Performance Tools | Redmond, WA | https://careers.nintendo.com/
