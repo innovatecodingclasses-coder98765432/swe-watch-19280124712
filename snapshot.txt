@@ -87,6 +87,7 @@ CACI | Configuration Control/Data Management Co-op - Spring & Summer 2027 | Danb
 CAS | Cheminformatics Scientist Intern | Columbus, OH | https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail
 CAS | Technology Intern - Databases | Columbus, OH | https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail
 CAS | Technology Intern - Software Engineering | Columbus, OH | https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail
+CLEAR | Engineering Intern | NYC | https://job-boards.greenhouse.io/clear/jobs/8501848
 CLO Virtual Fashion | R&D Intern 🎓 | United States | https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply
 CYLNDR Studios | Junior Developer Intern | Durham, NC NYC | https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153
 Cadence Design Systems | Software Engineer Intern | Edinburgh, UK | https://cadence.wd1.myworkdayjobs.com/External_Careers/job/EDINBURGH-01/Intern-Software-Engineer--Summer-2027--Three-Month-Duration----_R57170
@@ -269,6 +270,7 @@ M&T Bank | Technology Intern | Buffalo, NY | https://mtb.wd5.myworkdayjobs.com/C
 MACOM | Linear Photonics Software Engineer Intern | Hamilton Township, NJ | https://macomtech.csod.com/ux/ats/careersite/4/requisition/3963/application
 MIT Lincoln Laboratory | Summer Research Program Intern - Air Traffic Control Systems, Group | Lexington, MA | https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Air-Traffic-Control-Systems-(Group-04-43)-MA-02420/1434254800/
 Mackenzie Investments | Investment Management Intern - AI Fixed Income | Montreal, QC, Canada | https://careersen-mackenzieinvestments.icims.com/jobs/6844/job
+ManTech | C++ Developer Intern | Lexington Park, MD | https://mantech.avature.net/en_US/careers/JobDetail/67268
 Marmon Holdings | AI Development Intern - Data Services | Chicago, IL | https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1
 Marmon Holdings | AI Development Intern - Data Services | Chicago, IL | https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460
 Marvell | AI Infrastructure Engineer Intern | Santa Clara, CA | https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829
