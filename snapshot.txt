@@ -41,6 +41,7 @@ Amtrak | System Engineer Intern | Wilmington, DE | https://careers.amtrak.com/jo
 Anduril | Business Systems Engineer Intern | Costa Mesa, CA | https://boards.greenhouse.io/andurilindustries/jobs/5300647007
 Anduril | Software Engineer Intern - Connected Warfare | Washington, DC | https://boards.greenhouse.io/andurilindustries/jobs/5275839007
 Apex | Software Engineering Operating Systems Intern | LA | https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915/application
+Applied Technical Services | Agentic AI Developer Intern | Marietta, GA | https://www.paycomonline.net/v4/ats/web.php/portal/1821c6983d9ba3adedfe39848c720b8f/jobs/420564
 Aptima | Software Engineer Intern | Fairborn, OH | https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662
 Arrowstreet Capital | Software Engineer Intern | Boston, MA | https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Software-Engineer-Intern--Summer-2027_R1561
 Asana | Software Engineer Intern | Vancouver, BC, Canada | https://www.asana.com/jobs/apply/8443370
@@ -62,12 +63,20 @@ Bandwidth | Software Engineer Intern | Raleigh, NC | https://job-boards.greenhou
 Bandwidth | Software Engineer Intern | Raleigh, NC | https://job-boards.greenhouse.io/bandwidth/jobs/8414444
 Bandwidth | Software Engineer Intern | Raleigh, NC | https://job-boards.greenhouse.io/bandwidth/jobs/8414448
 Bandwidth | Software Engineer Intern | Raleigh, NC | https://job-boards.greenhouse.io/bandwidth/jobs/8414452
-Bank of Montreal | Junior Mainframe Developer Co-op Intern | Toronto, ON, Canada | https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620
-Bank of Montreal | Junior Software Developer Co-op Intern | Toronto, ON, Canada | https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562
+Bank of Montreal | Junior Mainframe Developer Co-op Intern | Toronto, ON, Canada | https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-2
+Bank of Montreal | Junior Mainframe Developer Co-op Intern | Toronto, ON, Canada | https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-1
+Bank of Montreal | Junior Software Developer Co-op Intern | Toronto, ON, Canada | https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-2
+Bank of Montreal | Junior Software Developer Co-op Intern | Toronto, ON, Canada | https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565-2
+Bank of Montreal | Junior Software Developer Co-op Intern | Toronto, ON, Canada | https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-1
+Bank of Montreal | Junior Software Developer Co-op Intern | Toronto, ON, Canada | https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565-1
 Bank of Montreal | Junior Software Developer Co-op Intern | Toronto, ON, Canada | https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565
-Bank of Montreal | Software Developer Co-op Intern | Toronto, ON, Canada | https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602
+Bank of Montreal | Software Developer Co-op Intern | Toronto, ON, Canada | https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-2
+Bank of Montreal | Software Developer Co-op Intern | Toronto, ON, Canada | https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568-2
+Bank of Montreal | Software Developer Co-op Intern | Toronto, ON, Canada | https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-2
+Bank of Montreal | Software Developer Co-op Intern | Toronto, ON, Canada | https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-1
+Bank of Montreal | Software Developer Co-op Intern | Toronto, ON, Canada | https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568-1
+Bank of Montreal | Software Developer Co-op Intern | Toronto, ON, Canada | https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-1
 Bank of Montreal | Software Developer Co-op Intern | Toronto, ON, Canada | https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568
-Bank of Montreal | Software Developer Co-op Intern | Toronto, ON, Canada | https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597
 Baxter International | Digital Applications SW-Systems Intern | Raleigh, NC | https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1
 Benchling | Software Engineer Intern | SF | https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099/application
 Berkshire Hathaway Specialty Insurance | Technology Intern | Stevens Point, WI | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html
@@ -83,7 +92,6 @@ Brady | Software Development Intern | Milwaukee, WI | https://myjobs.adp.com/bra
 Bristol Myers Squibb | Data Science Intern - Data Science - Pharmacometric Programming 🎓 | Cambridge, MA Princeton, NJ | https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303
 Brooklyn Public Library | Web Applications Intern - Web Applications | Brooklyn, NY | https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL/job/Central-Library/SUNY-Summer-Intern--WebApps-_JR2026-438
 CACI | Application Developer Intern | King George, VA | https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149
-CACI | Configuration Control/Data Management Co-op - Spring & Summer 2027 | Danbury, CT | https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005
 CAS | Cheminformatics Scientist Intern | Columbus, OH | https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail
 CAS | Technology Intern - Databases | Columbus, OH | https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail
 CAS | Technology Intern - Software Engineering | Columbus, OH | https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail
@@ -111,7 +119,6 @@ Celestica | AI Agent Developer and Sales Enablement Intern - Growth Enablement /
 Celestica | Student Intern - Software & Hardware Engineer | Austin, TX | https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/
 Centrica | Technology Intern | Reading, UK | https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Technology-Summer-Intern_R0093714
 Chartway Credit Union | Core Developer Intern - Core Developer | Virginia Beach, VA | https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application
-CoServ | Software Engineer Intern | Corinth, TX | https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail
 Collaborative Robotics | Software Engineer Intern - Agentic Robotics 🎓 | Santa Clara, CA | https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application
 Collaborative Robotics | Software Engineer Intern - Autonomy | Santa Clara, CA | https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56/application
 Collaborative Robotics | Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics | Santa Clara, CA | https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application
@@ -143,7 +150,6 @@ ENFOS | Software Engineer Intern | Durham, NC Chicago, IL | https://job-boards.g
 EP Wealth Advisors | Data AI Engineer Intern | Austin, TX Torrance, CA | https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b/apply
 Eaton | Software Engineering Intern - Research & Development Engineering | Burlington, ON, Canada | https://eaton.eightfold.ai/careers/job/687240420337
 Edible Brands | Software Engineer Intern | Sandy Springs, GA | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html
-Electronic Theatre Controls (ETC) | Software Engineer Intern | Middleton, WI | https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply
 Element Biosciences | Software Development Intern | San Diego, CA | https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004
 Empire State Realty Trust | AI Intern | NYC | https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply
 Encore | IT Application Development Intern - Summer 2027 | Schiller Park, IL | https://recruiting2.ultipro.com/AUD1001AUDV/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail
@@ -170,7 +176,6 @@ GM Financial | Robotic Process Automation Intern | Irving, TX | https://fa-exvu-
 GM Financial | Software Engineer Intern | Irving, TX | https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496
 Genentech | Bioanalytical Sciences Intern - RBIO Project Management & AI Operations | South SF | https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1
 Genentech | Computational Sciences Center of Excellence Intern - Analytics and Workflows 🎓 | South SF | https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Sciences-Center-of-Excellence--CsCOE----Analytics-and-Workflows--A-W-_202612-132040
-Genentech | Computational Sciences Intern - Center of Excellence 🎓 | South SF | https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742
 Genentech | Intern - Multiple Teams | South SF | https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern----Pharma-Technical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079
 General Dynamics Information Technology | Artificial Intelligence/Machine Learning Software Development and Engineer Intern | Bossier City, LA | https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023
 General Dynamics Information Technology | Cloud Developer Intern | Falls Church, VA | https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3
@@ -464,6 +469,7 @@ State Street | Software Engineer Intern | Boston, MA | https://statestreet.wd1.m
 State Street | Software Engineer Intern | Boston, MA | https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504
 State Street | Software Engineer Intern | Quincy, MA | https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801236
 State Street | Software Engineer Intern | Quincy, MA | https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238
+State Street | Software Engineer Intern | Quincy, MA | https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801241
 State Street | Software Engineer/AI Engineering Technology Intern | Boston, MA Quincy, MA | https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460
 State of North Carolina | Application Development Intern | North Carolina | https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Application-Development-Intern_JR-129759
 Summit Credit Union | Software/Application Engineer Intern | Cottage Grove, WI | https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail
