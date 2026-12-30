@@ -28,7 +28,6 @@ Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | P
 Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Santa Cruz, CA | https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program
 Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Seattle, WA Bellevue, WA | https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program
 Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Sunnyvale, CA | https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program
-Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Vancouver, BC, Canada | https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program
 Amazon | Junior Software Development Engineer Intern - Junior Developer Program | Detroit, MI | https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program
 Amazon | Junior Software Development Engineer Intern | San Diego, CA | https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program
 Amazon | Junior Software Development Engineer Intern | San Luis Obispo, CA | https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program
@@ -38,7 +37,6 @@ Amentum | Software Engineer Intern | Huntsville, AL | https://pae.wd1.myworkdayj
 Americo Financial Life and Annuity | Software Development Intern | Kansas City, MO | https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply
 Anduril | Business Systems Engineer Intern | Costa Mesa, CA | https://boards.greenhouse.io/andurilindustries/jobs/5300647007
 Anduril | Software Engineer Intern - Connected Warfare | Washington, DC | https://boards.greenhouse.io/andurilindustries/jobs/5275839007
-Apex | Software Engineering Operating Systems Intern | LA | https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915/application
 Aptima | Software Engineer Intern | Fairborn, OH | https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662
 Arrowstreet Capital | Software Engineer Intern | Boston, MA | https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Software-Engineer-Intern--Summer-2027_R1561
 Asana | Software Engineer Intern | Vancouver, BC, Canada | https://www.asana.com/jobs/apply/8443370
@@ -161,7 +159,6 @@ Entegris | Filtration Portfolio Automation Intern | Billerica, MA | https://ente
 Esri | Software Engineer Intern | St. Louis, MO | https://job-boards.greenhouse.io/studentprogram/jobs/5286753007
 Evolve Technology | Front-End Software Engineer Intern | Waltham, MA | https://apply.workable.com/evolv-technology/j/164E81E772/apply
 Faith Technologies | AI Engineer Intern | Menasha, WI | https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516
-Farm Bureau Financial Services | Information Technology Intern | West Des Moines, IA | https://fbfs.csod.com/ux/ats/careersite/1/requisition/6816/application
 Figure | Middleware Intern | San Jose, CA | https://job-boards.greenhouse.io/figureai/jobs/4736967006
 First Resonance | Software Engineer Intern - Platform | LA | https://jobs.ashbyhq.com/first-resonance/0c88b508-432d-442d-aa5f-486e08aaf5a7/application
 Foot Locker | GenAI & Automation Intern | NYC | https://careers.footlocker.com/jobs/76327
@@ -208,6 +205,7 @@ HP Inc. | Personal Systems Engineer Intern | Spring, TX | https://hp.wd5.myworkd
 HP Inc. | Personal Systems Engineering Intern | Spring, TX | https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404
 HP Inc. | Software Engineer Intern - Product & Developer Productivity | SF | https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803
 HP Inc. | Software Engineer Intern - Product & Developer Productivity | SF | https://hp.wd5.myworkdayjobs.com/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803-1
+Haemonetics | Software Development Intern - R&D | Boston, MA | https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359
 Handshake | Software Engineer Intern | SF | https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application
 HeartFlow | Software Development Intern - Reporting and Visualization 🎓 | SF | https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004
 Helcim | Software Intern | Calgary, AB, Canada | https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314
@@ -382,6 +380,7 @@ Rivian and Volkswagen Group Technologies | Software Engineer Intern - Connected 
 Rivian | Software Engineer Intern - AI Platform, Autonomy | Palo Alto, CA | https://careers.rivian.com/jobs/37339
 Robinhood | Software Engineer Intern - iOS | Menlo Park, CA | https://boards.greenhouse.io/robinhood/jobs/8417735
 Roblox | Software Engineer Intern - Engine | Vancouver, BC, Canada | https://careers.roblox.com/jobs/8386080
+Rocket Lab Corporation | Information Systems Intern | Albuquerque, NM | https://job-boards.greenhouse.io/rocketlab/jobs/8237280003
 Roku | AI Engineering Intern | Cambridge, UK | https://www.weareroku.com/jobs/8345947
 Roku | AI Engineering Intern | Manchester, UK | https://www.weareroku.com/jobs/8345954
 Roku | Software Engineer Intern | Cambridge, UK | https://www.weareroku.com/jobs/8345963
@@ -485,6 +484,7 @@ T.D. Williamson | Software Engineer Intern | Tulsa, OK | https://tdwilliamson.wd
 TD Bank | Technology Industry Placement Intern | Belfast, UK | https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Technology-Industry-Placement---Belfast--12-Month-Placement-_R_1528160
 Tactile Medical | Integration Engineer Intern | Minneapolis, MN | https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009
 Tactile Medical | Salesforce Software Engineer Intern | Minneapolis, MN | https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009
+Terac | Engineering Intern | SF | https://jobs.ashbyhq.com/terac/5a7820f1-90f6-4c52-a749-d8b4a8fdf137/application
 TerraPower | AI Developer Intern | Bellevue, WA | https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009
 Tesla | CAE Engineer Intern - Drive Systems | Palo Alto, CA | https://www.tesla.com/careers/search/job/291767
 Tesla | Content Integration Engineer Intern - Vehicle Firmware | Palo Alto, CA | https://www.tesla.com/careers/search/job/292993
@@ -517,6 +517,7 @@ Tria Federal | Growth Operations Intern | Arlington County, Arlington, VA | http
 Trilogy Health Services | Information Systems Developer of AI and Automated Solutions Intern | Louisville, KY | https://jobs.trilogyhs.com/jobs/214624
 Trinzic | Defense & Intel Software Engineer Intern | 11 locations Orlando, FL King of Prussia, PA Colorado Springs, CO Lexington, MA Chantilly, VA Ann Arbor, MI Lexington Park, MD Beavercreek, OH Huntsville, AL Kihei, HI El Segundo, CA | https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Chantilly-Virginia/Defense---Intel--D-I----Software-Engineering-Internship_R3001235
 US Foods | Application Developer Intern | Rosemont, IL | https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447
+United Airlines | Digital Technology Intern | Houston, TX Chicago, IL | https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602
 United States Steel | IT / Software Intern | Fairfield, AL | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad
 Universal Health Services | Software Engineer Intern | King of Prussia, PA | https://jobs.uhsinc.com/jobs/399372
 Universal Health Services | Software Engineer Intern | King of Prussia, PA | https://jobs.uhsinc.com/jobs/399410
