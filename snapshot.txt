@@ -4,9 +4,13 @@ AMETEK | Engineering Automation and AI Intern | San Diego, CA | https://jobs.ame
 APEX Analytix | Application Developer Intern | Greensboro, NC | https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a
 ASML | Operational Efficiency Engineer Intern | San Diego, CA | https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669
 ASML | Proto Operations Engineer Intern | Wilton, CT | https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449
-AVEVA | Software Developer Intern | Cambridge, UK | https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern---UK_R015082
-AVEVA | Software Developer Intern | Cambridge, UK | https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern--Core-AI----UK_R015084
 AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | https://jobs.smartrecruiters.com/AbbVie/3743990017553036
+Activision-Blizzard | Engine Programming Intern | Montreal, QC, Canada | https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Stagiaire-Programmation-de-Moteur_R028420
+Activision-Blizzard | Gameplay Programmer Intern | Montreal, QC, Canada | https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Programmation-en-Jouabilit_R028424
+Activision-Blizzard | Programming and Automation Intern | Québec City, QC, Canada | https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Beenox-t-2027---Stagiaire-en-programmation-et-automatisation_R028425-1
+Activision-Blizzard | Software Engineering Co-op - Software Development | Vancouver, BC, Canada | https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Vancouver-_R028404
+Activision-Blizzard | Summer Intern UI/UX Tech Design - UI/UX Tech Design | Middleton, WI | https://xboxgaming.wd1.myworkdayjobs.com/External/job/Middleton/Activision-2027-Summer-Internships---UI--UX-Tech-Design_R028072
+Activision-Blizzard | UI Programming Intern | Québec City, QC, Canada | https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Stage-Beenox-t-2027---Stagiaire-en-programmation-UI_R028423
 Acuity Insurance | Software Engineer Intern | Remote in USA Sheboygan, WI | https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail
 Addepar | AI Engineer Intern | NYC | https://job-boards.greenhouse.io/addepar1/jobs/8927543002
 Addepar | Software Engineer Intern | Edinburgh, UK | https://job-boards.greenhouse.io/addepar1/jobs/8927507002
@@ -94,6 +98,7 @@ Brady | Software Development Intern | Milwaukee, WI | https://myjobs.adp.com/bra
 Bristol Myers Squibb | Data Science Intern - Data Science - Pharmacometric Programming 🎓 | Cambridge, MA Princeton, NJ | https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303
 Brooklyn Public Library | Web Applications Intern - Web Applications | Brooklyn, NY | https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL/job/Central-Library/SUNY-Summer-Intern--WebApps-_JR2026-438
 CACI | Application Developer Intern | King George, VA | https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149
+CAPITAL Services | Software Development Intern | Sioux Falls, SD | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html
 CAS | Cheminformatics Scientist Intern | Columbus, OH | https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail
 CAS | Technology Intern - Databases | Columbus, OH | https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail
 CAS | Technology Intern - Software Engineering | Columbus, OH | https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail
@@ -189,12 +194,12 @@ General Dynamics Mission Systems | Full-Stack Software Engineer Intern | Chantil
 General Dynamics Mission Systems | Software Engineer Intern | Manassas, VA | https://careers-gdms.icims.com/jobs/79755/job
 General Dynamics Mission Systems | Software/Systems Engineering Intern | Middletown, RI | https://careers-gdms.icims.com/jobs/75808/job
 Genius Sports | Engineering Intern | NYC | https://boards.greenhouse.io/geniussports/jobs/7988854003
+Genmab | Clinical Biomarker Data Analytics Intern | Princeton, NJ | https://careers.genmab.com/global/en/job/R19035
 Glencore | Industrial Placement Programme Intern - Commercial Engineering | London, UK | https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5058411101
 GlobalFoundries | Fab Systems Setup & Routing Intern | Essex Junction, VT | https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Electrical-Test-Engineering-Intern--Summer-2027-_JR-2604641
 GlobalFoundries | Tapeout Engineering Business Products & Engineer Intern | Austin, TX | https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Tapeout-Engineering-Business-Products---Engineering-Intern--Summer-2027-_JR-2604926
 GoFundMe | Software Engineer Intern | SF | https://job-boards.greenhouse.io/gofundme/jobs/8380406
 Goaly | Applied AI Engineer Intern | Palo Alto, CA | https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application
-Goldman Sachs | Summer Analyst Intern - Multiple Teams | Albany, NY | https://higher.gs.com/roles/189373
 GreenLancer | Software Engineer Intern - Summer 2027 Internship | Detroit, MI | https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc
 Guardant Health | AI/Data Science Intern | Palo Alto, CA | https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1
 Guardant Health | Software AI Intern | Palo Alto, CA | https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1
@@ -230,6 +235,8 @@ IBM | Microsoft Agentic AI Engineer Intern | Toronto, ON, Canada | https://caree
 IBM | Software Developer Intern | 4 locations Austin, TX San Jose, CA Durham, NC Lowell, MA | https://careers.ibm.com/en_US/careers/JobDetail
 ICONIQ Capital | Engineering Intern | SF | https://job-boards.greenhouse.io/iconiqhandshake/jobs/8394060
 IDEMIA | Full Stack Software Engineer Intern | Eden Prairie, MN | https://uscareers-idemia.icims.com/jobs/8707/job
+Idaho National Laboratory | Automated Spectrum Test System Development Intern - Aspect | Idaho Falls, ID | https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2544
+Idaho National Laboratory | Gamma/Neutron Imaging Intern | Idaho Falls, ID | https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2417
 Illinois Housing Development Authority | Software Engineer Intern | Chicago, IL | https://workforcenow.adp.com/job
 Illinois Tool Works | Software Development Intern | 17 locations Pennsylvania Delaware Washington, DC Vermont Connecticut Florida New Hampshire South Carolina Georgia Virginia Rhode Island NYC Maryland Massachusetts North Carolina New Jersey Louisiana | https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781
 Illinois Tool Works | Software Development Intern | Florida | https://careers.itw.com/global/en/job/JR11781
@@ -254,6 +261,9 @@ Javelin Global Commodities | Software Engineering Intern | London, UK | https://
 KPMG | AI Builder Intern/Co-op | 4 locations Montreal, QC, Canada Toronto, ON, Canada Calgary, AB, Canada Vancouver, BC, Canada | https://careers.kpmg.ca/jobs/38679
 Kentucky Farm Bureau | Application Programmer Analyst Intern | Louisville, KY | https://careers-kyfb.icims.com/jobs/2482/job
 Kimball International | Information Technology Integration Engineer Intern | Jasper, IN | https://myjobs.adp.com/kimballcareers/cx/job-details
+Kinetic Vision | Engineering Applications Development Co-op | Cincinnati, OH | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html
+Kinetic Vision | Interactive Applications Development Co-op | Cincinnati, OH | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html
+Kinetic Vision | Web and Cloud Co-op | Cincinnati, OH | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html
 Lam Research | Computational Software Engineer Intern 🎓 | Waltham, MA | https://lamresearch.eightfold.ai/careers/job/1099557272232
 Lanteris Space Systems | Verification and Validation Infrastructure Intern | San Jose, CA | https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639
 Lifeway | Front-End Engineer Intern | Nashville, TN Remote in USA | https://hq-lifeway.icims.com/jobs/27216/job
