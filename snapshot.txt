@@ -2,7 +2,6 @@
 AFL | Web Design/Development Intern | Duncan, SC | https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail
 AMETEK | Engineering Automation and AI Intern | San Diego, CA | https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/
 APEX Analytix | Application Developer Intern | Greensboro, NC | https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a
-ASML | Operational Efficiency Engineer Intern | San Diego, CA | https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669
 ASML | Proto Operations Engineer Intern | Wilton, CT | https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449
 AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | https://jobs.smartrecruiters.com/AbbVie/3743990017553036
 Activision-Blizzard | Engine Programming Intern | Montreal, QC, Canada | https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Stagiaire-Programmation-de-Moteur_R028420
@@ -225,8 +224,6 @@ Huntington Ingalls Industries | Software Engineer Intern | Crane, IN | https://j
 Hyundai Motor Company | UX Prototype Intern | Irvine, CA | https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-(Internship-Summer-2027)-CA-92618/1455403700/
 IBM | AI Software Engineer Intern | 4 locations San Jose, CA Durham, NC NYC Poughkeepsie, NY | https://careers.ibm.com/en_US/careers/JobDetail
 IBM | Application Developer Intern - Contact Centre Solutions | Bedford, NS, Canada | https://careers.ibm.com/en_US/careers/JobDetail
-IBM | Application Developer Intern - Oracle | Baton Rouge, LA | https://careers.ibm.com/en_US/careers/JobDetail
-IBM | Application Developer Intern | Buffalo, NY | https://careers.ibm.com/en_US/careers/JobDetail
 IBM | Application Modernization Developer Intern | Montreal, QC, Canada Toronto, ON, Canada | https://careers.ibm.com/en_US/careers/JobDetail
 IBM | Customer Experience Developer Intern | Toronto, ON, Canada | https://careers.ibm.com/en_US/careers/JobDetail
 IBM | Federal Software Engineer Intern - Software Engineering | Ottawa, ON, Canada | https://careers.ibm.com/en_US/careers/JobDetail
@@ -479,16 +476,8 @@ Staples | Software Engineer Intern - Enterprise Product & Pricing Platforms | Fr
 Starfish Space | Software Engineer Intern | Tukwila, WA | https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application
 StataCorp | Econometrics Intern | College Station, TX | https://stata.clearcompany.com/careers/jobs/040407fb-c883-8d94-17c3-ecc32adccad8/apply
 StataCorp | Statistics Intern 🎓 | College Station, TX | https://stata.clearcompany.com/careers/jobs/9cf06e6c-aac1-5416-38fc-fce92ae5cee0/apply
-State Street | Software Engineer Intern - Integration Services | Quincy, MA | https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234
-State Street | Software Engineer Intern | Boston, MA | https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1
-State Street | Software Engineer Intern | Boston, MA | https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272
-State Street | Software Engineer Intern | Boston, MA | https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504
-State Street | Software Engineer Intern | Quincy, MA | https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801236
-State Street | Software Engineer Intern | Quincy, MA | https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238
-State Street | Software Engineer/AI Engineering Technology Intern | Boston, MA Quincy, MA | https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460
 State of North Carolina | Application Development Intern | North Carolina | https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Application-Development-Intern_JR-129759
 Summit Credit Union | Software/Application Engineer Intern | Cottage Grove, WI | https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail
-Synopsys | Computational Mechanics & Meshing Intern 🎓 | Sunnyvale, CA | https://synopsys.avature.net/careers/JobDetail/19909
 Synopsys | Software Engineering Intern - Year in Industry | Horsham, UK | https://synopsys.avature.net/careers/JobDetail/19805
 T.D. Williamson | Software Engineer Intern | Tulsa, OK | https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Engineering-Intern---Summer-2027_REQ-04014
 TD Bank | Technology Industry Placement Intern | Belfast, UK | https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Technology-Industry-Placement---Belfast--12-Month-Placement-_R_1528160
