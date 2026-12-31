@@ -207,8 +207,6 @@ Guardant Health | Software Engineer Intern | Palo Alto, CA | https://gh.wd1.mywo
 Guardant Health | Web Applications Intern | Palo Alto, CA | https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1
 HP Inc. | Personal Systems Engineer Intern | Spring, TX | https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1
 HP Inc. | Personal Systems Engineering Intern | Spring, TX | https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404
-HP Inc. | Software Engineer Intern - Product & Developer Productivity | SF | https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803
-HP Inc. | Software Engineer Intern - Product & Developer Productivity | SF | https://hp.wd5.myworkdayjobs.com/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803-1
 Haemonetics | Software Development Intern - R&D | Boston, MA | https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359
 Handshake | Software Engineer Intern | SF | https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application
 HeartFlow | Software Development Intern - Reporting and Visualization 🎓 | SF | https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004
@@ -230,7 +228,6 @@ IBM | Federal Software Engineer Intern - Software Engineering | Ottawa, ON, Cana
 IBM | Intern Applied AI Specialist - Cloud Full Stack Development | Bedford, NS, Canada | https://careers.ibm.com/en_US/careers/JobDetail
 IBM | Microsoft Agentic AI Engineer Intern | Toronto, ON, Canada | https://careers.ibm.com/en_US/careers/JobDetail
 IBM | Software Developer Intern | 4 locations Austin, TX San Jose, CA Durham, NC Lowell, MA | https://careers.ibm.com/en_US/careers/JobDetail
-ICONIQ Capital | Engineering Intern | SF | https://job-boards.greenhouse.io/iconiqhandshake/jobs/8394060
 IDEMIA | Full Stack Software Engineer Intern | Eden Prairie, MN | https://uscareers-idemia.icims.com/jobs/8707/job
 Idaho National Laboratory | Automated Spectrum Test System Development Intern - Aspect | Idaho Falls, ID | https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2544
 Idaho National Laboratory | Gamma/Neutron Imaging Intern | Idaho Falls, ID | https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2417
@@ -465,7 +462,6 @@ Skydio | Middleware Software Engineer Intern | San Mateo, CA | https://jobs.ashb
 Skydio | Wireless Software Engineer Intern | San Mateo, CA | https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639/application
 Skyworks | AI Engineering Co-op 🎓 | United States | https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/
 Snap | Software Engineer Intern - Summer 2027 | 4 locations LA NYC Bellevue, WA Sunnyvale, CA | https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI
-Southern First Bank | Development/Programming Intern | Greenville, SC | https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail
 Southwest Power Pool | Operations Developer Intern | Little Rock, AR | https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail
 Sphere Entertainment Co. | Technology Operations Graduate Student Associate Intern | Burbank, CA | https://www.sphereentertainmentco.com/job/5321548007
 Spotlight | Software Development Intern | Kansas City, MO | https://careers.spotlightar.com/jobs/751591-software-development-intern
