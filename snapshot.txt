@@ -152,7 +152,6 @@ DwyerOmega | Software Engineer Intern | Westerville, OH | https://recruiting.pay
 E-gineering | Software Development Intern | Indianapolis, IN | https://job-boards.greenhouse.io/eginterns/jobs/8770427002
 ENFOS | Software Engineer Intern | Durham, NC Chicago, IL | https://job-boards.greenhouse.io/enfos/jobs/4469165009
 ENFOS | Software Engineer Intern | Durham, NC Chicago, IL | https://job-boards.greenhouse.io/enfos/jobs/4547269009
-EP Wealth Advisors | Data AI Engineer Intern | Austin, TX Torrance, CA | https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b/apply
 Eaton | Software Engineering Intern - Research & Development Engineering | Burlington, ON, Canada | https://eaton.eightfold.ai/careers/job/687240420337
 Edible Brands | Software Engineer Intern | Sandy Springs, GA | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html
 Element Biosciences | Software Development Intern | San Diego, CA | https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004
@@ -291,8 +290,6 @@ Medical Associates Clinic & Health Plans | IT AI Development Intern | Dubuque, I
 Medpace | Software Development Co-op | Cincinnati, OH | https://careers.medpace.com/jobs/14082
 Melaleuca | Software Development Intern | Idaho Falls, ID | https://recruiting2.ultipro.com/MEL1001MEL/JobBoard/d5ffce96-7247-41c4-831b-454b3454c233/OpportunityDetail
 Mesirow | Software Developer Intern - IT | Chicago, IL | https://recruiting2.ultipro.com/mes1003mfac/JobBoard/69451223-cdce-4faf-9407-23a2cd5ac83b/OpportunityDetail
-MiTek | Software Engineer Intern | Chesterfield, MO | https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Chesterfield-MO-USA/Software-Engineering-Intern--MiTek-Production-_R06669-6
-MiTek | Software Engineer Intern | Greenwood Village, CO | https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Greenwood-Village-CO-USA/Software-Engineering-Intern--MiTek-Structure-_R06668-1
 Michaels Stores | Digital Software Engineer Intern | Irving, TX | https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Digital-eCommerce-Engineering_R00328727
 Michaels Stores | Software Engineer Intern | Irving, TX | https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Software-Engineering_R00328731
 Microsoft | Software Engineer Intern - CoreAI | SF Redmond, WA NYC | https://apply.careers.microsoft.com/careers/job/1970393557114913
@@ -313,7 +310,6 @@ NVIDIA | AI and Quant Devtech Engineering Intern 🎓 | Canada Santa Clara, CA U
 NVIDIA | Accounting AI Solution Engineer Intern | Canada Santa Clara, CA United States | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1
 NVIDIA | Agentic AI Engineer Intern - Summer 2027 🎓 | Canada Santa Clara, CA United States | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524
 NVIDIA | Deep Learning Software Engineer Intern | Toronto, ON, Canada Canada Remote in Canada | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1
-NVIDIA | Math Libraries Intern | Canada Santa Clara, CA United States | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449
 NVIDIA | Systems Research Intern - Observability 🎓 | Canada Santa Clara, CA United States | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Systems-Research-Intern--Observability---Summer-2027_JR2026644
 NVIDIA | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA United States | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589
 NetApp | Software Engineer Intern - Cloud | Morrisville, NC San Jose, CA | https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Cloud)-CA-95128/1450618600/
@@ -475,6 +471,7 @@ StataCorp | Statistics Intern 🎓 | College Station, TX | https://stata.clearco
 State of North Carolina | Application Development Intern | North Carolina | https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Application-Development-Intern_JR-129759
 Summit Credit Union | Software/Application Engineer Intern | Cottage Grove, WI | https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail
 Synopsys | Software Engineering Intern - Year in Industry | Horsham, UK | https://synopsys.avature.net/careers/JobDetail/19805
+Synopsys | Technical-Engineering Intern 🎓 | Sunnyvale, CA | https://synopsys.avature.net/careers/JobDetail/20525
 T.D. Williamson | Software Engineer Intern | Tulsa, OK | https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Engineering-Intern---Summer-2027_REQ-04014
 TD Bank | Technology Industry Placement Intern | Belfast, UK | https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Technology-Industry-Placement---Belfast--12-Month-Placement-_R_1528160
 Tactile Medical | Integration Engineer Intern | Minneapolis, MN | https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009
