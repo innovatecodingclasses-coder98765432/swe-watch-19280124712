@@ -318,7 +318,6 @@ NetJets | Software Engineer Intern | Columbus, OH | https://netjets.jobs.hr.clou
 NetJets | Software Engineer Intern | Columbus, OH | https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426880100/
 Netic | Software Engineer Intern | SF | https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1/application
 New York Life Insurance Company | IBM i Developer Intern | Tampa, FL | https://newyorklife.eightfold.ai/careers/job/45406361
-New York Power Authority | AI Engineer Intern | White Plains, NY | https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/
 Nex | Software Engineer Intern - Sports & Fitness - Game Development | San Jose, CA | https://job-boards.greenhouse.io/nex/jobs/5421056008
 Nightwing Intelligence Solutions | Software Developer Intern/Co-op | Huntsville, AL | https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348
 NinjaHoldings | Software Engineer Intern | Chicago, IL | https://ninjaholdings.breezy.hr/p/23a015fea536/apply
@@ -361,7 +360,6 @@ QinetiQ | Software Engineering Year In Industry Placement Intern | Farnborough, 
 Qualcomm | Embedded Software Engineering Intern - Interim Engineering Intern - Systems | Markham, ON, Canada | https://qualcomm.eightfold.ai/careers/job/446722433802
 Qualcomm | GPU Compiler Development Intern - Interim Engineering Intern - HW | Markham, ON, Canada | https://qualcomm.eightfold.ai/careers/job/446722198182
 Quest Analytics | Software Engineer Intern - C# - ASP.NET | Overland Park, KS | https://jobs.lever.co/questanalytics/8e5758b7-6945-4c22-9f89-3d029ca9716f/apply
-REGENT | Mission Software Engineering Intern 🎓 | North Kingstown, RI | https://jobs.ashbyhq.com/regent/1da518a0-9030-48d1-a58c-15d1f88f0eaa/application
 RWE | AI Engineer Intern | Austin, TX Chicago, IL | https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/
 RaceTrac | Retail Technologies Intern | Atlanta, GA | https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046
 RaceTrac | Software Developer Intern | Atlanta, GA | https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044
@@ -411,7 +409,6 @@ Royal Bank of Canada | Wealth Management Intern - Technology/Developer | Toronto
 Ruan | Application Development Intern | Des Moines, IA | https://ruan.wd5.myworkdayjobs.com/ruan_careers/job/Des-Moines-IA/Apps-Dev-Intern---Summer-2027_2026-R124
 Rubrik | Software Engineer Intern - Summer 2027 | Palo Alto, CA | https://www.rubrik.com/company/careers/departments/job.8187334
 Ryan | Application Development Intern - Application Development | Burlington, VT | https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Burlington/Summer-2027-Intern--Application-Development_R0020810-1
-S&P Global | Summer Intern - Index Design | Dallas, TX | https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2
 SAS | Optimization Intern 🎓 | Cary, NC | https://careers-sas.icims.com/jobs/42754/job
 SOTI | Software Developer Intern | Mississauga, ON, Canada | https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10650
 SOTI | Software Developer Intern | Mississauga, ON, Canada | https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10718
@@ -459,7 +456,6 @@ Skydio | Wireless Software Engineer Intern | San Mateo, CA | https://jobs.ashbyh
 Skyworks | AI Engineering Co-op 🎓 | United States | https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/
 Snap | Software Engineer Intern - Summer 2027 | 4 locations LA NYC Bellevue, WA Sunnyvale, CA | https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI
 Southwest Power Pool | Operations Developer Intern | Little Rock, AR | https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail
-Sphere Entertainment Co. | Technology Operations Graduate Student Associate Intern | Burbank, CA | https://www.sphereentertainmentco.com/job/5321548007
 Spotlight | Software Development Intern | Kansas City, MO | https://careers.spotlightar.com/jobs/751591-software-development-intern
 Stand Insurance | Applied Science Software Engineer Intern | SF | https://jobs.ashbyhq.com/standinsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58/application
 Staples | Full Stack Software Engineer Intern 🎓 | Austin, TX | https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77145
