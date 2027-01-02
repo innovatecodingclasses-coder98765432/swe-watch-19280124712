@@ -264,7 +264,6 @@ Lifeway | Software Engineer Intern - Full Stack - Back-End | Remote in USA | htt
 Linde | AI/Digital Intern | Tonawanda, NY | https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application
 Lockheed Martin | Cyber Software Engineer Intern - Space | Herndon, VA | https://lockheedmartin.eightfold.ai/careers/job/996477642584
 Lockheed Martin | Cyber Software Engineer Intern - Space | Herndon, VA | https://lockheedmartin.eightfold.ai/careers/job/996477645419
-Lockheed Martin | Engineering Intern - RMS Core | Mt Laurel Township, NJ | https://lockheedmartin.eightfold.ai/careers/job/996478131488
 Lockheed Martin | Software Engineer Intern - RMS Core | Orlando, FL | https://lockheedmartin.eightfold.ai/careers/job/996478758564
 Lockheed Martin | Software Engineer Intern - RMS Core | Orlando, FL | https://lockheedmartin.eightfold.ai/careers/job/996478761923
 Lockheed Martin | Software Engineer Intern - Space | Littleton, CO | https://lockheedmartin.eightfold.ai/careers/job/996477854794
@@ -293,7 +292,6 @@ Mesirow | Software Developer Intern - IT | Chicago, IL | https://recruiting2.ult
 Michaels Stores | Digital Software Engineer Intern | Irving, TX | https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Digital-eCommerce-Engineering_R00328727
 Michaels Stores | Software Engineer Intern | Irving, TX | https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Software-Engineering_R00328731
 Microsoft | UX Engineer Intern | Redmond, WA | https://apply.careers.microsoft.com/careers/job/1970393557078228
-Millennial Software Solutions | Engineering Intern - Forge Automated Code Assessment | Chantilly, VA | https://recruiting.paylocity.com/Recruiting/Jobs/Details/4634228
 Miller Industries, LLC | Design Automation Development Intern | Fenton, MI | https://recruitingbypaycor.com/career/JobIntroduction.action
 Miller Industries, LLC | Software Development Intern | Fenton, MI | https://recruitingbypaycor.com/career/JobIntroduction.action
 MillerKnoll | AI Solutions Engineering Intern | Holland, MI | https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2
@@ -520,7 +518,6 @@ West Bend Insurance | IT Intern - IT Software Engineer | Madison, WI West Bend, 
 Western Digital | Software Engineering Intern | 6 locations Fremont, CA Rochester, MN San Jose, CA Irvine, CA Colorado Springs, CO Longmont, CO | https://jobs.smartrecruiters.com/WesternDigital/744000160975819
 Williams International | Full Stack Developer Intern | Pontiac, MI | https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail
 Winklevoss Capital | Software Engineer Intern | NYC | https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28/application
-WoodmenLife | Software Engineer Intern | Omaha, NE | https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3007
 Yazaki | Software Engineer Intern - EI Software | Canton, MI | https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379130155/
 Yazaki | Software Engineer Intern - EI Software | Canton, MI | https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379258555/
 Zoox | Software Engineer Intern - Software Platforms & Product | Foster City, CA | https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520/apply
