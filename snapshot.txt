@@ -42,7 +42,6 @@ Americo Financial Life and Annuity | Software Development Intern | Kansas City, 
 Anduril | Business Systems Engineer Intern | Costa Mesa, CA | https://boards.greenhouse.io/andurilindustries/jobs/5300647007
 Anduril | Software Engineer Intern - Connected Warfare | Washington, DC | https://boards.greenhouse.io/andurilindustries/jobs/5275839007
 Aptima | Software Engineer Intern | Fairborn, OH | https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662
-Arrowstreet Capital | Software Engineer Intern | Boston, MA | https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Software-Engineer-Intern--Summer-2027_R1561
 Asana | Software Engineer Intern | Vancouver, BC, Canada | https://www.asana.com/jobs/apply/8443370
 Ascend Learning | Software Engineer Intern | Leawood, KS | https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/
 Atoms | Software Engineer Intern | 5 locations Seattle, WA SF LA NYC Mountain View, CA | https://job-boards.greenhouse.io/cssmerge/jobs/8963704002
@@ -103,6 +102,7 @@ CAS | Cheminformatics Scientist Intern | Columbus, OH | https://recruiting.ultip
 CAS | Technology Intern - Databases | Columbus, OH | https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail
 CAS | Technology Intern - Software Engineering | Columbus, OH | https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail
 CLEAR | Engineering Intern | NYC | https://job-boards.greenhouse.io/clear/jobs/8501848
+CLO Virtual Fashion | R&D Intern 🎓 | United States | https://jobs.lever.co/clovirtualfashion/1e8133b5-68e8-422e-b9b2-696d29f24731/apply
 CLO Virtual Fashion | R&D Intern 🎓 | United States | https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply
 CYLNDR Studios | Junior Developer Intern | Durham, NC NYC | https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153
 Cadence Design Systems | Software Engineer Intern | Edinburgh, UK | https://cadence.wd1.myworkdayjobs.com/External_Careers/job/EDINBURGH-01/Intern-Software-Engineer--Summer-2027--Three-Month-Duration----_R57170
@@ -515,7 +515,6 @@ Visa | Software Engineer Intern | Cambridge, UK | https://visa.wd5.myworkdayjobs
 Vital Lyfe | Software Engineer Intern | Torrance, CA | https://jobs.ashbyhq.com/vital-lyfe/5b5e7e6d-d59e-410b-9a7f-619717c3c942/application
 Waters | IT Digital Intern | Milford, MA | https://uscareers-waters.icims.com/jobs/30387/job
 Waters | IT Intern - AI Center of Excellence | Milford, MA | https://uscareers-waters.icims.com/jobs/30398/job
-Wellmark | Software Engineer Intern - AI Platform Team | Des Moines, IA | https://jobs.smartrecruiters.com/WellmarkInc/744000159260670
 Werner Electric Supply | AI Intern | Appleton, WI | https://recruiting2.ultipro.com/WER1000WERE/JobBoard/9cc9fbca-288f-4c69-99d7-b81d31b89844/OpportunityDetail
 West Bend Insurance | IT Intern - IT Software Engineer | Madison, WI West Bend, WI | https://careers-thesilverlining.icims.com/jobs/3752/job
 Western Digital | Software Engineering Intern | 6 locations Fremont, CA Rochester, MN San Jose, CA Irvine, CA Colorado Springs, CO Longmont, CO | https://jobs.smartrecruiters.com/WesternDigital/744000160975819
